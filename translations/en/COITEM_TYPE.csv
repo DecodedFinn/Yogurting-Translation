@@ -8458,12 +8458,12 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 19008,potion_0002,Ultimate Pack Milk,Super-premium pack milk. Rumor has it whoever drinks it will one day be the strongest human alive.,Restores 500 HP,8,6,1,0
 19009,potion_0003,Chosen One's Bottle Milk,Super-premium bottled milk. Rumor has it only the handful chosen by the goddess of fate ever get to taste it.,Restores 960 HP,8,6,1,0
 19010,potion_0004,Conqueror's Big Bottle Milk,Super-premium big bottle of milk. Rumor has it whoever drinks it will one day rule the world.,Restores 1440 HP,8,6,1,0
-10006,potion_0006,Premium Triangle Milk,Milk in an old-fashioned triangle carton. A highly nutritious brand from one region only.,Restores 300 HP,8,4,1,0
-10007,potion_0007,Premium Pack Milk,Milk in a square carton. A highly nutritious brand from one region only.,Restores 730 HP,8,4,1,0
-10008,potion_0008,Premium Bottle Milk,Bottled milk that gives you a boost. A highly nutritious brand from one region only.,Restores 1200 HP,8,4,1,0
-10009,potion_0009,Premium Big Bottle Milk,Drink all you want of this highly nutritious milk from one region only!,Restores 1750 HP,8,4,1,0
+10006,potion_0006,Premium Triangle Milk,"Milk in an old-fashioned triangle carton. A premium regional brand, rich in nutrients.",Restores 300 HP,8,4,1,0
+10007,potion_0007,Premium Pack Milk,"Milk in a square carton. A premium regional brand, rich in nutrients.",Restores 730 HP,8,4,1,0
+10008,potion_0008,Premium Bottle Milk,"Bottled milk that gives you a boost. A premium regional brand, rich in nutrients.",Restores 1200 HP,8,4,1,0
+10009,potion_0009,Premium Big Bottle Milk,"Drink all you want of this premium regional milk, rich in nutrients!",Restores 1750 HP,8,4,1,0
 10010,potion_0010,PET Bottle Milk,"Special milk in a PET bottle, made for milk fanatics!",Restores 2060 HP,8,4,1,0
-10011,potion_0011,Premium PET Bottle Milk,"Special milk in a PET bottle, made for milk fanatics! And it's a highly nutritious brand from one region only!",Restores 2410 HP,8,4,1,0
+10011,potion_0011,Premium PET Bottle Milk,"Special milk in a PET bottle, made for milk fanatics! And it's a premium regional brand, rich in nutrients!",Restores 2410 HP,8,4,1,0
 20001,potionhigh_0001,ガンバミン 101,瞬間的に栄養補給してくれる神秘のドリンク,瞬間的に HPを 110 回復,8,4,1,1
 20002,potionhigh_0002,ガンバミン 404,瞬間的に栄養補給してくれる神秘のドリンク,瞬間的に HPを 1440 回復,8,4,1,1
 29001,potionhigh_9001,ファンタミニオレンジ,瞬間的に体力を回復してくれるファンタミニボトルオレンジ味,瞬間的に HPを 60 回復,8,4,1,1
@@ -8477,7 +8477,7 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 29015,potionhigh_9011,イベントガンバミンV,スポーツマンにオススメの勝利のドリンク。飲むとパワーゲージが1回分チャージされる,HP完全回復、パワー +1,8,7,1,1
 29016,potionhigh_0001,ガンバミン01,稀少な薬草やスパイスを混ぜて作られたという、超高級な栄養ドリンクの試作品。量産化されたガンバミンはこれの廉価版。これを飲んだ者はいつか人間の限界を越えられるという噂がある,瞬間的に HPを 110 回復,8,6,1,1
 20003,potionhigh_0003,ガンバミン 202,瞬間的に栄養補給してくれる神秘のドリンク,瞬間的に HPを 670 回復,8,4,1,1
-30001,etc_cs030001,Greenhouse Card Key,A card key for the greenhouse. It opens a gate somewhere inside.,Opens the greenhouse,7,1,0,0
+30001,etc_cs030001,Greenhouse Card Key,A card key for the greenhouse. It opens a gate somewhere inside.,Greenhouse gate key,7,1,0,0
 30002,etc_cs030002,Origami,Brightly colored paper. Fold it into all kinds of shapes.,Sells at the store,7,0,0,0
 30003,etc_cs030003,Paper Crane,The classic origami craft. People fold a thousand of them as a get-well gift.,Sells at the store,7,0,0,0
 30004,etc_cs030004,STAR Candy,"Star-shaped candy. It isn't especially tasty, but it's surprisingly popular.",Sells at the store,7,0,0,0
@@ -8499,22 +8499,22 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 30020,etc_cs030020,Green Jelly,Edible green jelly. Apparently it tastes like matcha.,Sells at the store,8,0,0,0
 30021,etc_cs030021,Plant Thorn,A sharp plant thorn. They say it evolved from part of the stem so the plant could protect itself.,Sells at the store,9,0,0,0
 30022,etc_cs030022,Flower Seed,Nobody knows what plant it's from. Plant it and maybe you'll find out?,Sells at the store,9,0,0,0
-30023,etc_cs030023,Great Baraus Fruit,"The fruit of a Great Baraus. One theory says it's not a fruit at all but a kind of core. It's hard to come by, so it sells for a lot.",Sells high at store,9,0,0,0
+30023,etc_cs030023,Great Baraus Fruit,"The fruit of a Great Baraus. One theory says it's not a fruit at all but a kind of core. It's hard to come by, so it sells for a lot.",Sells for more,9,0,0,0
 30024,etc_cs030024,Wood Chip,An ordinary chip of wood. With some work it could be used for woodcraft.,Sells at the store,9,0,0,0
 30025,etc_cs030025,Spore,A kind of seed released by fungi like mushrooms. It can reproduce asexually.,Sells at the store,8,0,0,0
 30026,etc_cs030026,Empty Wallet,A wallet with nothing in it. Who did it belong to?,Sells at the store,7,0,0,0
 30027,etc_cs030027,Matches,"For lighting fires. The front says ""XX Cafe"".",Sells at the store,7,0,0,0
 30028,etc_cs030028,Hair Mousse,Used to style your hair. Banned under the school rules.,Sells at the store,7,0,0,0
 30029,etc_cs030029,Cartridge Case,The shell ejected after a bullet is fired.,Sells at the store,10,0,0,0
-30030,etc_cs030030,Magazine,"A cartridge packed with bullets. They're hard to get, so apparently they trade for a lot.",Sells at the store,10,0,0,0
+30030,etc_cs030030,Ammo Magazine,"A cartridge packed with bullets. They're hard to get, so apparently they trade for a lot.",Sells at the store,10,0,0,0
 30031,etc_cs030031,Iron Pipe,A pipe made of iron. Pretty heavy.,Sells at the store,10,0,0,0
-30032,etc_cs030032,Sticking Plaster,First aid for small cuts.,Sells at the store,7,0,0,0
+30032,etc_cs030032,Adhesive Bandage,First aid for small cuts.,Sells at the store,7,0,0,0
 30033,etc_cs030033,Red Medicine,A red medicine rumored to work on any wound. Nobody knows what's in it.,Sells at the store,7,0,0,0
-30034,etc_cs030034,Kiseru Pipe,A pipe for smoking like a celebrity.,Sells high at store,7,0,0,0
+30034,etc_cs030034,Kiseru Pipe,A pipe for smoking like a celebrity.,Sells for more,7,0,0,0
 30035,etc_cs030035,Mineral Water,Clean water full of the minerals your body needs.,Sells at the store,8,0,0,0
 30036,etc_cs030036,Water Jelly,Clear jelly. It has no taste.,Sells at the store,8,0,0,0
 30037,etc_cs030037,Snail Meat,"Snail meat, which some countries apparently cook and eat. Very watery.",Sells at the store,8,0,0,0
-30038,etc_cs030038,Bell,A little bell that jingles every time it moves.,Sells high at store,7,0,0,0
+30038,etc_cs030038,Bell,A little bell that jingles every time it moves.,Sells for more,7,0,0,0
 30039,etc_cs030039,Meat,Meat of unknown origin. Probably safe to eat.,Sells at the store,11,0,0,0
 30040,etc_cs030040,Crocodile Leather,Apparently used to make luxury leather goods.,Sells at the store,11,0,0,0
 30041,etc_cs030041,Cat's Eye,"A gem with a cat's-eye pattern. Not one of the pricier gems, but collectors love it, so it trades fairly high.",Sells at the store,10,0,0,0
@@ -8524,11 +8524,11 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 30045,etc_cs030045,Knowledge Fountain Water,"Despite the name, it's a kind of sparkly powder. They say it's people's thoughts given form.",Sells at the store,10,0,0,0
 30046,etc_cs030046,Star Shard,A beautiful glittering crystal. They say it's Knowledge Fountain Water turned to crystal.,Sells at the store,10,0,0,0
 30047,etc_cs030047,Wool,Sheep's wool that holds in warmth well. Sometimes used to make cloth.,Sells at the store,11,0,0,0
-30048,etc_cs030048,Horn,A fully grown horn.,Sells at the store,11,0,0,0
-30049,etc_cs030049,Furry Handcuffs,Handcuffs lined with soft fur. What they're for is anyone's guess.,Sells high at store,7,0,0,0
+30048,etc_cs030048,Horn,"An impressive, fully grown horn.",Sells at the store,11,0,0,0
+30049,etc_cs030049,Furry Handcuffs,Handcuffs lined with soft fur. What they're for is anyone's guess.,Sells for more,7,0,0,0
 30050,etc_cs030050,Shuriken,"The weapon ninja assassins are famous for. The edges are sharp, so handle with care!",Sells at the store,10,0,0,0
-30051,etc_cs030051,Armor Fragment,A piece of iron armor.,Sells high at store,10,0,0,0
-30052,etc_cs030052,Antique Lock,A metal lock with antique-style decoration.,Sells high at store,10,0,0,0
+30051,etc_cs030051,Armor Fragment,A piece of iron armor.,Sells for more,10,0,0,0
+30052,etc_cs030052,Antique Lock,A metal lock with antique-style decoration.,Sells for more,10,0,0,0
 30053,etc_cs030053,Bat Wing,Part of a bat's wing.,Sells at the store,11,0,0,0
 30054,etc_cs030054,Grilled Mutton,Mutton seasoned with salt and pepper and grilled to a crisp. Delicious.,Sells at the store,7,0,0,0
 30055,etc_cs030055,Snail Creme Brulee,"A hearty dish of snail meat seasoned with milk and all sorts of things, then simmered in a pot.",Sells at the store,7,0,0,0
@@ -8551,14 +8551,14 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 30072,etc_cs030072,Rusted Cross,Evil ghosts often carry these. Some say it's soaked in poison.,Sells at the store,10,0,0,0
 30073,etc_cs030073,Rosary,"Worn around Nine Fox's neck. Some say it's really prayer beads, not a rosary, and there are other theories too.",Sells at the store,9,0,0,0
 30074,etc_cs030074,Foxfire,The fire Foxy uses as a light. The same flame Hitodama and Nine Fox throw when they attack.,Sells at the store,7,0,0,0
-30075,etc_cs030075,Orb of Darkness,A jewel said to be the source of Megadeath's power. They also say you can make a pact with a demon through it.,Sells high at store,11,0,0,0
+30075,etc_cs030075,Orb of Darkness,A jewel said to be the source of Megadeath's power. They also say you can make a pact with a demon through it.,Sells for more,11,0,0,0
 30076,etc_cs030076,Hair,Often found on the school floors. Beat Emily and you'll get lots.,Sells at the store,10,0,0,0
 30077,etc_cs030077,Eggshell,The shell Montal wears is the biggest eggshell in the world.,Sells at the store,11,0,0,0
 30078,etc_cs030078,Eyeball,Rumor has it eating one improves your eyesight.,Sells at the store,11,0,0,0
 30079,etc_cs030079,Frog's Braid,A servant frog's braid. Students bring one back from the fox cave as proof they passed the test of courage.,Sells at the store,11,0,0,0
 30080,etc_cs030080,Thigh Meat,Perfect for frying. Really tasty.,Sells at the store,11,0,0,0
 30081,etc_cs030081,Geta Sandals,"Hard to walk in until you're used to them, but a yukata and geta are the stylish way to spend the summer.",Sells at the store,9,0,0,0
-30082,etc_cs030082,Lucky Bag,"A bag marked ""Luck"". Often sold in New Year sales.",Sells at the store,7,0,0,0
+30082,etc_cs030082,Lucky Bag,"A bag marked ""Fortune"". Often sold in New Year sales.",Sells at the store,7,0,0,0
 30083,etc_cs030083,Jar,A jar for keeping pickled plums or miso.,Sells at the store,7,0,0,0
 30084,etc_cs030084,Cotton Candy,Yummy cotton candy. Some say the cloud Demp rides is really cotton candy.,Sells at the store,7,0,0,0
 30086,etc_cs030086,Sake Flask,The sake flask Kim Daegam carries.,Sells at the store,11,0,0,0
@@ -8609,7 +8609,7 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 30131,club_0004,Friendship Stone (Rename),An item for renaming a club.,Rename club,10,0,0,0
 30132,etc_cs030132,Puppet Talisman,The talisman that was stuck on a Hoggy Puppet. The pattern looks different from the ones Kurata makes.,Sells at the store,9,0,0,0
 30133,etc_cs030133,Iron Joint,A Hoggy Puppet's joint. Looks very sturdy.,Sells at the store,10,0,0,0
-30134,etc_cs030134,Bag of Souls,"The bag the Puppet Master carried. It held the souls collected to put into the master's ""works"".",Sells high at store,9,0,0,0
+30134,etc_cs030134,Bag of Souls,"The bag the Puppet Master carried. It held the souls it collected to put into its own ""works"".",Sells for more,9,0,0,0
 30135,etc_cs030135,Cursed Talisman,A cursed talisman the Puppet Master carried. Used to control dolls.,Sells at the store,9,0,0,0
 30136,etc_cs030136,Guard's Armband,A symbol of a guard's authority.,Sells at the store,7,0,0,0
 30137,etc_cs030137,Wind Orb,An orb holding the power of the wind. They say it's where Kamaitachi gets its power to teleport.,Sells at the store,11,0,0,0
@@ -8683,22 +8683,22 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 30205,etc_cs030205,Sowol Academy Student ID,Proves you're a Sowol Academy student. Don't worry if the photo doesn't look like you.,Sells at the store,7,0,0,0
 30206,etc_cs030206,Naughty Book,"A naughty book passed around in secret among the boys. Wholesome, good students shouldn't have one.",Sells at the store,7,0,0,0
 30207,etc_cs030207,Sowol Academy Handbook,"The student handbook issued at Sowol Academy. It's packed with school rules, but few students have the time to actually read it.",Sells at the store,7,0,0,0
-30208,etc_cs030208,President's Secret Photo Book,"A photo book of Ruben Shepherd, president of the Sowol Academy Student Council, passed around in secret among the girls. Every shot should be a candid one, yet somehow he's looking at the camera in all of them.",Sells at the store,7,0,0,0
+30208,etc_cs030208,President's Secret Photo Book,"A photo book of Ruben Shepherd, president of the Sowol Academy Student Council, passed around in secret among the girls. Every photo was supposedly taken in secret, yet somehow he's looking right at the camera in all of them.",Sells at the store,7,0,0,0
 30209,etc_cs030209,Medal of Manliness,"A medal for real men, given to those who complete Stefano's training. The girls aren't impressed, though, so having one won't make you popular.",Sells at the store,7,0,0,0
 30210,etc_cs030210,Old Sowol Academy Student ID,A Sowol Academy student ID in the old design. The black-and-white photo and faded paper speak of the years gone by.,Sells at the store,7,0,0,0
 30211,etc_cs030211,Worn-Out Colored Pencil,"A well-used colored pencil, stamped with the seal of a maker that no longer exists.",Sells at the store,7,0,0,0
 30212,etc_cs030212,Tattered Indoor Shoes,"Old indoor shoes nobody wears anymore. They're so black with dirt it's hard to believe they were ever white, and they smell awful.",Sells at the store,9,0,0,0
 30213,etc_cs030213,Old Reference Book,"An old study guide that doesn't match today's curriculum. The yellowed pages are full of doodles, which says a lot about how keen its owner was to study.",Sells at the store,9,0,0,0
 30214,etc_cs030214,Wooden Joint,"A wooden doll's joint. It's gone brittle, so it can't be reused as material.",Sells at the store,9,0,0,0
-30215,etc_cs030215,Millet Stalk,"A corn stalk. Folk crafts made from them are called ""kibigara work"".",Sells at the store,9,0,0,0
+30215,etc_cs030215,Corn Stalk,"A corn stalk. Folk crafts made from them are called ""kibigara work"".",Sells at the store,9,0,0,0
 30216,etc_cs030216,Estiva Bus Ticket,A ticket for the bus from Estiva to the other schools.,Lets you ride a bus,9,0,0,0
 30217,etc_cs030217,Sowol Bus Ticket,A ticket for the bus from Sowol Academy to the other schools.,Lets you ride a bus,9,0,0,0
 30218,etc_cs030218,Common Bus Ticket,A ticket for the bus to the other schools.,Lets you ride a bus,9,0,0,0
-30219,etc_cs030207,A Member's Notebook,A notebook that looks like it belongs to a member of some group. Someone must have dropped it.,Sells at the store,8,0,0,0
-30220,etc_cs030209,An Executive's Medal,A medal that looks like a must-have for an executive of some group. Someone must have dropped it.,Sells high at store,8,0,0,0
-30221,qe000010,Thick Needle,A thick needle for sewing.,Sells high at store,7,0,0,0
-30222,qe000011,Thick Spool,A spool wound with thick sewing thread.,Sells high at store,9,0,0,0
-30223,qe000012,Herian Plum,"A plum that looks just like a Woodherian's head, which is why it's called a Herian plum.",Sells high at store,11,0,0,0
+30219,etc_cs030207,A Certain Member's Notebook,A notebook that looks like it belongs to a member of some group. Someone must have dropped it.,Sells at the store,8,0,0,0
+30220,etc_cs030209,A Certain Executive's Medal,A medal that looks like a must-have for an executive of some group. Someone must have dropped it.,Sells for more,8,0,0,0
+30221,qe000010,Thick Needle,A thick needle for sewing.,Sells for more,7,0,0,0
+30222,qe000011,Thick Spool,A spool wound with thick sewing thread.,Sells for more,9,0,0,0
+30223,qe000012,Herian Plum,"A plum that looks just like a Woodherian's head, which is why it's called a Herian plum.",Sells for more,11,0,0,0
 39001,etc_cs039001,Yo,"Collect the five colored balls ""Yo"", ""-"", ""Gu"", ""Ru"" and ""!"" and trade them for a Random Box!",Password,7,0,0,0
 39002,etc_cs039002,-,"Collect the five colored balls ""Yo"", ""-"", ""Gu"", ""Ru"" and ""!"" and trade them for a Random Box!",Password,8,0,0,0
 39003,etc_cs039003,Gu,"Collect the five colored balls ""Yo"", ""-"", ""Gu"", ""Ru"" and ""!"" and trade them for a Random Box!",Password,9,0,0,0
@@ -8717,7 +8717,7 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 39015,etc_cs039014,Scissors,Lets you play rock-paper-scissors with Anna and Nana.<br>Word is you get a present whether you win or lose?,Throws scissors,9,0,0,0
 39016,etc_cs039015,Rock,Lets you play rock-paper-scissors with Anna and Nana.<br>Word is you get a present whether you win or lose?,Throws rock,9,0,0,0
 39017,etc_cs039016,Paper,Lets you play rock-paper-scissors with Anna and Nana.<br>Word is you get a present whether you win or lose?,Throws paper,9,0,-2063597568,-1522014006
-39019,etc_cs030001,Hanbok Voucher,"Give it to Anna and Nana to trade it for a traditional hanbok. It stops working once the event is over, so watch out!",Trade for a hanbok,9,0,0,0
+39019,etc_cs030001,Traditional Hanbok Voucher,"Give it to Anna and Nana to trade it for a traditional hanbok. It stops working once the event is over, so watch out!",Trade for a hanbok,9,0,0,0
 69999,etc_di069999,Secret!!!,???,???,7,4,3,0
 60001,etc_di060001,Stand001,立ち姿勢1,ダンスができる,7,4,3,0
 60002,etc_di060002,Basic001,落ちている物を拾うポーズ,ダンスができる,8,4,3,0
