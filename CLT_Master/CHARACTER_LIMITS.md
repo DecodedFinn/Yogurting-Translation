@@ -69,9 +69,9 @@ at all. They're not the same, and it matters which one you're editing.
 | STATE_CHANGE | name | 32 characters | confirmed client buffer size |
 | TITLE | description | 100 characters | confirmed client buffer size (LoadTitle; nothing decompiled displays it) |
 | TITLE | condition | 100 characters | confirmed client buffer size |
-| COITEM_TYPE | name | 64 characters | tool-side cap, not read directly off a client buffer -- stay under it |
-| COITEM_TYPE | desc | 1024 characters | tool-side cap, not read directly off a client buffer -- stay under it |
-| COITEM_TYPE | extra | 64 characters | tool-side cap, not read directly off a client buffer -- stay under it |
+| COITEM_TYPE | name | 32 characters | confirmed client buffer size (wchar[33], LuCItemDB::LoadConsumables); over it runs on into the description |
+| COITEM_TYPE | desc | 1024 characters | confirmed client buffer size (wchar[1025]) |
+| COITEM_TYPE | extra | 20 characters | confirmed client buffer size (wchar[21]). Tight: "Can be sold at the school store" does not fit. Over 20 loses the terminator; 31 or more reaches the loader's row counter and the client stops reading the table |
 | EPISODE | t1 | 28 characters | confirmed twice over: the record is 0xc87 bytes, t1 sits at +0x04 and t2 at +0x3e, so the field is 29 wchars and 28 characters plus a terminator fits exactly. |
 | EPISODE | t2 | 1024 characters | confirmed client buffer size |
 | EPISODE | t3 | 512 characters | confirmed client buffer size |

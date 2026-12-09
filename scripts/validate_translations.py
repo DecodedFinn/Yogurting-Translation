@@ -107,6 +107,15 @@ HARD_LIMITS = {
     # characters (Ghidra's [1030] runs on into stack padding). Past 1029 the
     # message reaches the loader's row counter (local_1a4) and the client
     # stops reading the table, like ENITEM_TYPE.extra.
+    # LuCItemDB::LoadConsumables: int, char[33] code, then GetWordString into
+    # wchar[33] name, wchar[1025] desc, wchar[21] extra, then four ints. The
+    # row is stored with a fixed 0x228 dwords + 3 bytes (2211 = 4 + 33 + 66 +
+    # 2050 + 42 + 16), which confirms the sizes. An extra of 31+ characters
+    # runs past the four ints into the loader's row counter and the client
+    # stops reading the table, the ENITEM_TYPE.extra failure.
+    ("COITEM_TYPE", "name"): 32,
+    ("COITEM_TYPE", "desc"): 1024,
+    ("COITEM_TYPE", "extra"): 20,
     ("MATCHING_SYS_MSG", "id_code"): 32,
     ("MATCHING_SYS_MSG", "s1"): 128,
     ("MATCHING_SYS_MSG", "s2"): 1024,
@@ -114,9 +123,6 @@ HARD_LIMITS = {
 
 # Inferred/ambiguous limits -- reported as warnings only, never fail CI.
 SOFT_LIMITS = {
-    ("COITEM_TYPE", "name"): 64,
-    ("COITEM_TYPE", "desc"): 1024,
-    ("COITEM_TYPE", "extra"): 64,
     ("ITEM_BYUL_TYPE", "name"): 32,
     ("ITEM_BYUL_TYPE", "desc"): 1045,
     ("LOBBY", "name"): 28,
