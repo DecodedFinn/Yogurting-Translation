@@ -82,9 +82,9 @@ at all. They're not the same, and it matters which one you're editing.
 | ITEM_CHARGED_TYPE | desc1 | 1024 characters | confirmed client buffer size |
 | ITEM_CHARGED_TYPE | desc2 | 1024 characters | confirmed client buffer size (same file as desc1) |
 | MATCHING_EMOTICON | text | 255 characters, less for non-Latin languages | client converts this to a single-byte buffer at load, so multi-byte-per-character languages (CJK, etc.) get meaningfully less than 255 actual characters |
-| MATCHING_SYS_MSG | id_code | 32 characters | client buffer size, but overflow here is a soft/display issue rather than a hard parse failure -- still don't rely on going over |
-| MATCHING_SYS_MSG | s1 | 128 characters | same as above |
-| MATCHING_SYS_MSG | s2 | 1029 characters | same as above |
+| MATCHING_SYS_MSG | id_code | 32 characters | confirmed client buffer size (wchar[33], FUN_101574f0). It is a lookup key (`Srv0001`), not text: leave it as it is |
+| MATCHING_SYS_MSG | s1 | 128 characters | confirmed client buffer size (wchar[129]); over it runs on into the message |
+| MATCHING_SYS_MSG | s2 | 1024 characters | confirmed: the row is stored with a fixed 0x94A-byte copy, so the message buffer is wchar[1025]. 1025-1029 characters loads but the stored message loses its terminator; past 1029 it overwrites the loader's row counter and the client stops reading the table |
 | MON | name | 32 characters | confirmed client buffer size |
 | MONSTER_BASIS | name | 32 characters | confirmed client buffer size |
 | NOTIFY_MSG | text | not confirmed | the number in the tooling is an arbitrary safety ceiling, not a real client limit -- nobody's confirmed the actual cap here, so keep this one short and don't push it |
