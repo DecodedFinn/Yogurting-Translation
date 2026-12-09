@@ -1,0 +1,105 @@
+index,fmt,af8,id_len,id_code,s1,s2
+0,A,7,7,Eng0201,,A lovely school memory has been saved.
+1,B,105,7,Eng0202,,Not enough free disk space to save the screenshot.
+2,B,201,7,Srv0001,Disconnected,The connection to the server was lost.
+3,B,202,7,Srv0002,Connection Failed,Can't connect to the server.
+4,B,203,7,Srv0003,Disconnected,You were disconnected because your account logged in from somewhere else.
+5,B,207,7,Srv0004,Disconnected,"Sorry, we've had to end your connection."
+6,B,204,7,SVr0101,,Normal
+7,B,205,7,Svr0102,,Busy
+8,B,206,7,Svr0103,Notice,"Your game client is out of date, so the game can't start.<br>Please download and install the latest version, then try again. ($1)"
+9,B,301,7,Log0003,Already Connected,You're connected somewhere else. Disconnect that session?
+10,B,302,7,Log0022,Character Will Be Deleted,Making a new character deletes your current one. Continue?
+11,B,303,7,Log0004,,<br><br>Welcome to Yogurting!<br><br>Please enter your Attraction ID<br>and password!
+12,B,304,7,Log0023,,You're already connected. Disconnect and log in?
+13,B,305,7,Log0001,,Your Attraction ID or password is <br>incorrect.<br>Please check and try again.
+14,B,306,7,Log0002,,Your Attraction ID or password is <br>incorrect.<br>Please check and try again.
+15,B,307,7,Log0024,,"The world is busy right now,<br>so responses are slow."
+16,B,308,7,Log0025,,Can't connect.<br>Please wait a little while and try again.
+17,B,309,7,Log0005,,Only testers can connect right now.
+18,B,310,7,Log0006,,"The trial period has ended. If you used quick registration, please complete full registration. If you registered a trial ID before 2006/07/12, please create a new ID."
+19,B,311,7,Log0007,,This account is being deleted<br>and can't be used.
+20,B,312,7,Log0008,,Can't connect to the world.
+21,B,313,7,Log0009,,No response.<br>The connection is lagging.
+22,B,314,7,Log0010,,There are no worlds<br>available right now.
+23,B,315,7,Log0011,,The connection to the<br>game server was lost.
+24,B,316,7,Log0012,,Can't connect to the<br>game server.
+25,B,317,7,Log0013,,Can't connect to the<br>world.
+26,B,318,7,Log0014,,"Wait!<br>If you make a new character,<br>this one will disappear!!"
+27,B,319,7,Log0015,,$1 people are waiting to connect to the server.
+28,B,320,7,Log0016,,We're checking your Attraction ID<br>at your request.<br>Please try connecting again later.
+29,B,321,7,Log0017,,"To play Yogurting, please log in on the official site first."
+30,B,322,7,Log0018,,The wrong password was entered<br>5 or more times!<br>Please log in on the<br>official Yogurting site to check.
+31,B,323,7,Log0019,,"Sorry, players under 12<br>can't connect!<br>Come play Yogurting<br>once you turn 12!"
+32,B,324,7,Log0020,,You can play Yogurting<br>with a parent's or guardian's consent.<br>Please visit the official site<br>for details.
+33,B,325,7,Log0021,,An unknown problem<br>has occurred.<br>Sorry for the trouble. Please visit the official site<br>and contact the Web Help Desk.
+34,B,326,7,Log0026,Waiting to Connect,$1 people are waiting to connect.
+35,B,327,7,Log0027,,<br><br><br><br>Connecting to<br>Yogurting
+36,B,337,7,Log0028,Waiting to Connect,Estimated time until you connect: $1 seconds.
+37,B,338,7,Log0029,Can't Connect,You can't connect after 10 PM.
+38,B,328,7,Log0101,,Your game fee is unpaid or your subscription has expired.
+39,B,329,7,Log0102,,This ID is unverified or has been suspended.
+40,B,330,7,Log0103,,This ID is unverified or has been suspended.
+41,B,331,7,Log0104,,This ID is unverified or has been suspended.
+42,B,332,7,Log0105,,Yogurting is now fully launched. Please link your Attraction ID at the GungHo Attraction Center.
+43,B,333,7,Log0106,,The beta has ended. Please wait for the official launch.
+44,B,334,7,Log0107,,"The trial period has ended. If you used quick registration, please complete full registration. If you registered a trial ID before 2006/07/12, please create a new ID."
+45,B,335,7,Log0108,,Incorrect ID or password.
+46,B,336,7,Log0109,,Please change your<br>character name<br>on the website.
+47,B,401,10,Create0001,,Failed to create the character.
+48,B,402,10,Create0002,,Server connection error.
+49,B,403,10,Create0101,,That name is already taken.
+50,B,404,10,Create0102,,That name can't be used.
+51,B,405,10,Create0103,,Character names can be up to 12 characters long.
+52,B,412,10,Create0104,,Character names must be at least 6 characters long.
+53,B,406,10,Create0201,,Invalid date. Please enter your birthday again.
+54,B,407,10,Create0301,,Invalid phone number. Please check it and try again.
+55,B,408,10,Create0302,,Please enter 4 digits only.
+56,B,409,10,Create0303,,That number can't be used.
+57,B,410,10,Create0304,,An unknown error occurred.
+58,B,411,10,Create0305,,Failed to delete the character.
+59,B,501,7,End0001,Quit Yogurting,Do you really want to quit?
+60,B,511,7,Esc0001,,"You can't use the ""/escape"" command during an episode. Please use ""Return to School"" instead."
+61,B,512,7,Esc0002,Escape,"If you use the ""/escape"" command, you'll be moved to the nearest warp point when you reconnect."
+62,B,513,7,Esc0003,,Escape request canceled.
+63,B,601,10,M_Info0001,,$1 TAFF
+64,B,602,10,M_Info0002,,Level $1
+65,B,611,8,Club0001,,[Club][Create] That name can't be used.
+66,B,612,8,Club0301,,[Club] You can't select that player.
+67,B,613,8,Club0302,,[Club][Expel Member] Please choose someone from the list.
+68,B,614,8,Club0303,,[Club][Appoint Vice President] Please choose someone from the list.
+69,B,615,8,Club0304,,[Club][Hand Over Presidency] Please choose someone from the list.
+70,B,616,8,Club0401,,[Club][Message] There's no one to send it to.
+71,B,617,8,Club0501,,President
+72,B,618,8,Club0114,,[Club][Invite] Wrong phone number.
+73,B,619,8,Club0113,,[Club][Invite] You've blocked this player's calls. Unblock them before inviting.
+74,B,620,8,Club0112,,[Club][Invite] You can't invite yourself.
+75,B,621,8,Club0115,,[Club][Invite] The club is full.
+76,B,622,8,Club0204,Leave Club,"If you leave, you can't rejoin for 1 week. Leave the club?"
+77,B,623,8,Club0305,Expel Member,Expel $1 from the club?
+78,B,624,8,Club0306,Hand Over Presidency,Make $1 the new club president?
+79,B,625,8,Club0402,Club-wide Message,You can send $1 more club-wide messages today. Send a message to every club member?
+80,B,626,8,Club0307,Appoint Vice President,Appoint $1 as vice president?
+81,B,627,8,Club0308,Dismiss Vice President,Remove $1 as vice president?
+82,B,628,8,Club0309,Step Down as Vice President,Step down as vice president?
+83,B,629,8,Club0004,,Clubs are unavailable right now. Please try again later.
+84,B,630,8,Club0005,,You're not in a club.
+85,B,631,8,Club0002,,The club has been disbanded.
+86,B,632,8,Club0003,,The club is set to disband (scheduled for $1).
+87,B,633,8,Club0101,,[Club][Invite] Success.
+88,B,634,8,Club0102,,You can't invite this player.
+89,B,635,8,Club0103,,[Club][Invite] They're already a member.
+90,B,636,8,Club0104,,[Club][Invite] They've left school.
+91,B,637,8,Club0105,,[Club][Invite] Your invitation was declined.
+92,B,638,8,Club0106,,[Club][Invite] They can't be invited right now.
+93,B,639,8,Club0107,,"[Club][Invite] The club is set to disband, so you can't invite anyone."
+94,B,640,8,Club0108,,[Club][Invite] Failed.
+95,B,641,8,Club0201,,[Club][Leave] Success.
+96,B,642,8,Club0202,,[Club][Leave] Failed.
+97,B,643,8,Club0203,,[$1] joined the club.
+98,B,644,8,Club0310,,You were expelled from [$1].
+99,B,645,8,Club0205,,You left [$1].
+100,B,646,8,Club0311,,[Club][Expel] Failed.
+101,B,647,8,Club0312,,[$1] was expelled.
+102,B,648,8,Club0313,,[$1] is the new club president.
+103,B,649,8,Club0314,,[Club] Failed to hand over the presidency.
