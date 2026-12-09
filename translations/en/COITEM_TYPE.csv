@@ -8478,102 +8478,102 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 29016,potionhigh_0001,ガンバミン01,稀少な薬草やスパイスを混ぜて作られたという、超高級な栄養ドリンクの試作品。量産化されたガンバミンはこれの廉価版。これを飲んだ者はいつか人間の限界を越えられるという噂がある,瞬間的に HPを 110 回復,8,6,1,1
 20003,potionhigh_0003,ガンバミン 202,瞬間的に栄養補給してくれる神秘のドリンク,瞬間的に HPを 670 回復,8,4,1,1
 30001,etc_cs030001,Greenhouse Card Key,A card key for the greenhouse. It opens a gate somewhere inside.,Greenhouse gate key,7,1,0,0
-30002,etc_cs030002,Origami,Brightly colored paper. Fold it into all kinds of shapes.,Sells at the store,7,0,0,0
-30003,etc_cs030003,Paper Crane,The classic origami craft. People fold a thousand of them as a get-well gift.,Sells at the store,7,0,0,0
-30004,etc_cs030004,STAR Candy,"Star-shaped candy. It isn't especially tasty, but it's surprisingly popular.",Sells at the store,7,0,0,0
-30005,etc_cs030005,Torn Page,A scrap of paper that looks torn out of a book. It's too damaged to make out what it says.,Sells at the store,9,0,0,0
-30006,etc_cs030006,Hardcover,"The hard cover that protects a book. Whatever happened to it, there's nothing left inside.",Sells at the store,9,0,0,0
-30007,etc_cs030007,Piece of an Ancient Text,"A page torn from a very valuable ancient text that went missing from the library. The damage is light, so it looks like it could be repaired if you found all the other pieces.",Sells at the store,9,0,0,0
-30008,etc_cs030008,Ratchu Tail,A Ratchu's tail. It's shaped like a pinwheel.,Sells at the store,11,0,0,0
-30009,etc_cs030009,Dried Filefish,Filefish dried to keep. Tasty when grilled.,Sells at the store,11,0,0,0
-30010,etc_cs030010,Steel Fragment,A fragment of something made of steel. Rumor has it the Robot Research Club collects and refines these.,Sells at the store,10,0,0,0
-30011,etc_cs030011,Gear,A slightly old gear. Still looks usable.,Sells at the store,10,0,0,0
-30012,etc_cs030012,Ribbon,"A ribbon, often worn as an accessory.",Sells at the store,7,0,0,0
-30013,etc_cs030013,Spring,A wooden clockwork spring. Used to power things like karakuri dolls.,Sells at the store,7,0,0,0
-30014,etc_cs030014,Monera Thorn,"One of the bumpy, thorn-like bits that grow on a Monera. It isn't sharp.",Sells at the store,8,0,0,0
-30015,etc_cs030015,Luminous Substance,A mysterious substance that gives off a light so faint you can only see it in total darkness. Collect enough and you could read by it at night.,Sells at the store,8,0,0,0
-30016,etc_cs030016,Scrap of Cloth,A torn scrap of cloth.,Sells at the store,9,0,0,0
-30017,etc_cs030017,Cotton,Soft and warm. Often used to line clothes.,Sells at the store,7,0,0,0
-30018,etc_cs030018,Leaf,A flat plant leaf.,Sells at the store,9,0,0,0
-30019,etc_cs030019,Sticky Liquid,A gooey liquid. Touch it and it sticks to you and won't come off.,Sells at the store,8,0,0,0
-30020,etc_cs030020,Green Jelly,Edible green jelly. Apparently it tastes like matcha.,Sells at the store,8,0,0,0
-30021,etc_cs030021,Plant Thorn,A sharp plant thorn. They say it evolved from part of the stem so the plant could protect itself.,Sells at the store,9,0,0,0
-30022,etc_cs030022,Flower Seed,Nobody knows what plant it's from. Plant it and maybe you'll find out?,Sells at the store,9,0,0,0
+30002,etc_cs030002,Origami,Brightly colored paper. Fold it into all kinds of shapes.,Sells at the shop,7,0,0,0
+30003,etc_cs030003,Paper Crane,The classic origami craft. People fold a thousand of them as a get-well gift.,Sells at the shop,7,0,0,0
+30004,etc_cs030004,STAR Candy,"Star-shaped candy. It isn't especially tasty, but it's surprisingly popular.",Sells at the shop,7,0,0,0
+30005,etc_cs030005,Torn Page,A scrap of paper that looks torn out of a book. It's too damaged to make out what it says.,Sells at the shop,9,0,0,0
+30006,etc_cs030006,Hardcover,"The hard cover that protects a book. Whatever happened to it, there's nothing left inside.",Sells at the shop,9,0,0,0
+30007,etc_cs030007,Piece of an Ancient Text,"A page torn from a very valuable ancient text that went missing from the library. The damage is light, so it looks like it could be repaired if you found all the other pieces.",Sells at the shop,9,0,0,0
+30008,etc_cs030008,Ratchu Tail,A Ratchu's tail. It's shaped like a pinwheel.,Sells at the shop,11,0,0,0
+30009,etc_cs030009,Dried Filefish,Filefish dried to keep. Tasty when grilled.,Sells at the shop,11,0,0,0
+30010,etc_cs030010,Steel Fragment,A fragment of something made of steel. Rumor has it the Robotics Club collects and refines these.,Sells at the shop,10,0,0,0
+30011,etc_cs030011,Gear,A slightly old gear. Still looks usable.,Sells at the shop,10,0,0,0
+30012,etc_cs030012,Ribbon,"A ribbon, often worn as an accessory.",Sells at the shop,7,0,0,0
+30013,etc_cs030013,Spring,A wooden clockwork spring. Used to power things like karakuri dolls.,Sells at the shop,7,0,0,0
+30014,etc_cs030014,Monera Thorn,"One of the bumpy, thorn-like bits that grow on a Monera. It isn't sharp.",Sells at the shop,8,0,0,0
+30015,etc_cs030015,Luminous Substance,A mysterious substance that gives off a light so faint you can only see it in total darkness. Collect enough and you could read by it at night.,Sells at the shop,8,0,0,0
+30016,etc_cs030016,Scrap of Cloth,A torn scrap of cloth.,Sells at the shop,9,0,0,0
+30017,etc_cs030017,Cotton,Soft and warm. Often used to line clothes.,Sells at the shop,7,0,0,0
+30018,etc_cs030018,Leaf,A flat plant leaf.,Sells at the shop,9,0,0,0
+30019,etc_cs030019,Sticky Liquid,A gooey liquid. Touch it and it sticks to you and won't come off.,Sells at the shop,8,0,0,0
+30020,etc_cs030020,Green Jelly,Edible green jelly. Apparently it tastes like matcha.,Sells at the shop,8,0,0,0
+30021,etc_cs030021,Plant Thorn,A sharp plant thorn. They say it evolved from part of the stem so the plant could protect itself.,Sells at the shop,9,0,0,0
+30022,etc_cs030022,Flower Seed,Nobody knows what plant it's from. Plant it and maybe you'll find out?,Sells at the shop,9,0,0,0
 30023,etc_cs030023,Great Baraus Fruit,"The fruit of a Great Baraus. One theory says it's not a fruit at all but a kind of core. It's hard to come by, so it sells for a lot.",Sells for more,9,0,0,0
-30024,etc_cs030024,Wood Chip,An ordinary chip of wood. With some work it could be used for woodcraft.,Sells at the store,9,0,0,0
-30025,etc_cs030025,Spore,A kind of seed released by fungi like mushrooms. It can reproduce asexually.,Sells at the store,8,0,0,0
-30026,etc_cs030026,Empty Wallet,A wallet with nothing in it. Who did it belong to?,Sells at the store,7,0,0,0
-30027,etc_cs030027,Matches,"For lighting fires. The front says ""XX Cafe"".",Sells at the store,7,0,0,0
-30028,etc_cs030028,Hair Mousse,Used to style your hair. Banned under the school rules.,Sells at the store,7,0,0,0
-30029,etc_cs030029,Cartridge Case,The shell ejected after a bullet is fired.,Sells at the store,10,0,0,0
-30030,etc_cs030030,Ammo Magazine,"A cartridge packed with bullets. They're hard to get, so apparently they trade for a lot.",Sells at the store,10,0,0,0
-30031,etc_cs030031,Iron Pipe,A pipe made of iron. Pretty heavy.,Sells at the store,10,0,0,0
-30032,etc_cs030032,Adhesive Bandage,First aid for small cuts.,Sells at the store,7,0,0,0
-30033,etc_cs030033,Red Medicine,A red medicine rumored to work on any wound. Nobody knows what's in it.,Sells at the store,7,0,0,0
+30024,etc_cs030024,Wood Chip,An ordinary chip of wood. With some work it could be used for woodcraft.,Sells at the shop,9,0,0,0
+30025,etc_cs030025,Spore,A kind of seed released by fungi like mushrooms. It can reproduce asexually.,Sells at the shop,8,0,0,0
+30026,etc_cs030026,Empty Wallet,A wallet with nothing in it. Who did it belong to?,Sells at the shop,7,0,0,0
+30027,etc_cs030027,Matches,"For lighting fires. The front says ""XX Cafe"".",Sells at the shop,7,0,0,0
+30028,etc_cs030028,Hair Mousse,Used to style your hair. Banned under the school rules.,Sells at the shop,7,0,0,0
+30029,etc_cs030029,Cartridge Case,The shell ejected after a bullet is fired.,Sells at the shop,10,0,0,0
+30030,etc_cs030030,Ammo Magazine,"A cartridge packed with bullets. They're hard to get, so apparently they trade for a lot.",Sells at the shop,10,0,0,0
+30031,etc_cs030031,Iron Pipe,A pipe made of iron. Pretty heavy.,Sells at the shop,10,0,0,0
+30032,etc_cs030032,Adhesive Bandage,First aid for small cuts.,Sells at the shop,7,0,0,0
+30033,etc_cs030033,Red Medicine,A red medicine rumored to work on any wound. Nobody knows what's in it.,Sells at the shop,7,0,0,0
 30034,etc_cs030034,Kiseru Pipe,A pipe for smoking like a celebrity.,Sells for more,7,0,0,0
-30035,etc_cs030035,Mineral Water,Clean water full of the minerals your body needs.,Sells at the store,8,0,0,0
-30036,etc_cs030036,Water Jelly,Clear jelly. It has no taste.,Sells at the store,8,0,0,0
-30037,etc_cs030037,Snail Meat,"Snail meat, which some countries apparently cook and eat. Very watery.",Sells at the store,8,0,0,0
+30035,etc_cs030035,Mineral Water,Clean water full of the minerals your body needs.,Sells at the shop,8,0,0,0
+30036,etc_cs030036,Water Jelly,Clear jelly. It has no taste.,Sells at the shop,8,0,0,0
+30037,etc_cs030037,Snail Meat,"Snail meat, which some countries apparently cook and eat. Very watery.",Sells at the shop,8,0,0,0
 30038,etc_cs030038,Bell,A little bell that jingles every time it moves.,Sells for more,7,0,0,0
-30039,etc_cs030039,Meat,Meat of unknown origin. Probably safe to eat.,Sells at the store,11,0,0,0
-30040,etc_cs030040,Crocodile Leather,Apparently used to make luxury leather goods.,Sells at the store,11,0,0,0
-30041,etc_cs030041,Cat's Eye,"A gem with a cat's-eye pattern. Not one of the pricier gems, but collectors love it, so it trades fairly high.",Sells at the store,10,0,0,0
-30042,etc_cs030042,Wooden Dish,An old dish covered in scratches. Handy when you want people to toss you some spare change.,Sells at the store,7,0,0,0
-30043,etc_cs030043,Straw Hat,"A hat woven from straw. It has charm, but it's too small for students to wear.",Sells at the store,7,0,0,0
-30044,etc_cs030044,Sleeping Bag,"A must for outdoor types. With this, they say you can sleep anywhere.",Sells at the store,7,0,0,0
-30045,etc_cs030045,Knowledge Fountain Water,"Despite the name, it's a kind of sparkly powder. They say it's people's thoughts given form.",Sells at the store,10,0,0,0
-30046,etc_cs030046,Star Shard,A beautiful glittering crystal. They say it's Knowledge Fountain Water turned to crystal.,Sells at the store,10,0,0,0
-30047,etc_cs030047,Wool,Sheep's wool that holds in warmth well. Sometimes used to make cloth.,Sells at the store,11,0,0,0
-30048,etc_cs030048,Horn,"An impressive, fully grown horn.",Sells at the store,11,0,0,0
-30049,etc_cs030049,Furry Handcuffs,Handcuffs lined with soft fur. What they're for is anyone's guess.,Sells for more,7,0,0,0
-30050,etc_cs030050,Shuriken,"The weapon ninja assassins are famous for. The edges are sharp, so handle with care!",Sells at the store,10,0,0,0
+30039,etc_cs030039,Meat,Meat of unknown origin. Probably safe to eat.,Sells at the shop,11,0,0,0
+30040,etc_cs030040,Crocodile Leather,Apparently used to make luxury leather goods.,Sells at the shop,11,0,0,0
+30041,etc_cs030041,Cat's Eye,"A gem with a cat's-eye pattern. Not one of the pricier gems, but collectors love it, so it trades fairly high.",Sells at the shop,10,0,0,0
+30042,etc_cs030042,Wooden Dish,An old dish covered in scratches. Handy when you want people to toss you some spare change.,Sells at the shop,7,0,0,0
+30043,etc_cs030043,Straw Hat,"A hat woven from straw. It has charm, but it's too small for students to wear.",Sells at the shop,7,0,0,0
+30044,etc_cs030044,Sleeping Bag,"A must for outdoor types. With this, they say you can sleep anywhere.",Sells at the shop,7,0,0,0
+30045,etc_cs030045,Knowledge Fountain Water,"Despite the name, it's a kind of sparkly powder. They say it's people's thoughts given form.",Sells at the shop,10,0,0,0
+30046,etc_cs030046,Star Shard,A beautiful glittering crystal. They say it's Knowledge Fountain Water turned to crystal.,Sells at the shop,10,0,0,0
+30047,etc_cs030047,Wool,Sheep's wool that holds in warmth well. Sometimes used to make cloth.,Sells at the shop,11,0,0,0
+30048,etc_cs030048,Horn,"An impressive, fully grown horn.",Sells at the shop,11,0,0,0
+30049,etc_cs030049,Furry Shackles,Shackles lined with soft fur. What they're for is anyone's guess.,Sells for more,7,0,0,0
+30050,etc_cs030050,Shuriken,"The weapon ninja assassins are famous for. The edges are sharp, so handle with care!",Sells at the shop,10,0,0,0
 30051,etc_cs030051,Armor Fragment,A piece of iron armor.,Sells for more,10,0,0,0
 30052,etc_cs030052,Antique Lock,A metal lock with antique-style decoration.,Sells for more,10,0,0,0
-30053,etc_cs030053,Bat Wing,Part of a bat's wing.,Sells at the store,11,0,0,0
-30054,etc_cs030054,Grilled Mutton,Mutton seasoned with salt and pepper and grilled to a crisp. Delicious.,Sells at the store,7,0,0,0
-30055,etc_cs030055,Snail Creme Brulee,"A hearty dish of snail meat seasoned with milk and all sorts of things, then simmered in a pot.",Sells at the store,7,0,0,0
-30056,etc_cs030056,Bone,A bone of unknown origin.,Sells at the store,11,0,0,0
-30057,etc_cs030057,Skull,"A creepy skull. Human or animal, nobody can tell.",Sells at the store,11,0,0,0
-30058,etc_cs030058,Blackboard Eraser,For wiping the blackboard. Wraiths sometimes take one to play with.,Sells at the store,7,0,0,0
-30059,etc_cs030059,Chalk,For writing on the blackboard. Hold it at the wrong angle and it makes a horrible noise that gives you goosebumps.,Sells at the store,7,0,0,0
-30060,etc_cs030060,Scarf,A winter favorite. Foxy wears one a lot.,Sells at the store,7,0,0,0
-30061,etc_cs030061,Glow Orb,An orb that shines beautifully in the dark.,Sells at the store,7,0,0,0
-30062,etc_cs030062,Fox Fur,"Fine, glossy fox fur.",Sells at the store,10,0,0,0
-30063,etc_cs030063,Pencil,A study essential. Good for sketching too.,Sells at the store,9,0,0,0
-30064,etc_cs030064,Student ID,Proves which school and year you're in.,Sells at the store,9,0,0,0
-30065,etc_cs030065,Eraser,Erases mistakes and anything you'd rather nobody read.,Sells at the store,9,0,0,0
-30066,etc_cs030066,Mirror,A must-have for the girls. Some of the boys carry one too.,Sells at the store,10,0,0,0
-30067,etc_cs030067,Stone Fragment,Easy to find in the cemetery.,Sells at the store,10,0,0,0
-30068,etc_cs030068,Spirit Stone,"A stone left behind where someone died. Some call it a crystallized soul, others a trace of death.",Sells at the store,10,0,0,0
-30069,etc_cs030069,Pumpkin Head,The pumpkin head Halloween wears. Take it away and Halloween can't see and staggers around.,Sells at the store,9,0,0,0
-30070,etc_cs030070,Candle,A candle that lights up the dark. A must for a romantic evening.,Sells at the store,7,0,0,0
-30071,etc_cs030071,Mask,Monsters use these to hide who they really are.,Sells at the store,10,0,0,0
-30072,etc_cs030072,Rusted Cross,Evil ghosts often carry these. Some say it's soaked in poison.,Sells at the store,10,0,0,0
-30073,etc_cs030073,Rosary,"Worn around Nine Fox's neck. Some say it's really prayer beads, not a rosary, and there are other theories too.",Sells at the store,9,0,0,0
-30074,etc_cs030074,Foxfire,The fire Foxy uses as a light. The same flame Hitodama and Nine Fox throw when they attack.,Sells at the store,7,0,0,0
+30053,etc_cs030053,Bat Wing,Part of a bat's wing.,Sells at the shop,11,0,0,0
+30054,etc_cs030054,Grilled Mutton,Mutton seasoned with salt and pepper and grilled golden brown. Delicious.,Sells at the shop,7,0,0,0
+30055,etc_cs030055,Snail Creme Brulee,"A highly nutritious dish of snail meat seasoned with milk and all sorts of things, then simmered in a pot.",Sells at the shop,7,0,0,0
+30056,etc_cs030056,Bone,A bone of unknown origin.,Sells at the shop,11,0,0,0
+30057,etc_cs030057,Skull,"A creepy skull. Human or animal, nobody can tell.",Sells at the shop,11,0,0,0
+30058,etc_cs030058,Blackboard Eraser,For wiping the blackboard. Wraiths sometimes take one to play with.,Sells at the shop,7,0,0,0
+30059,etc_cs030059,Chalk,For writing on the blackboard. Hold it at the wrong angle and it makes a horrible noise that gives you goosebumps.,Sells at the shop,7,0,0,0
+30060,etc_cs030060,Scarf,A winter favorite. Foxy wears one a lot.,Sells at the shop,7,0,0,0
+30061,etc_cs030061,Glow Orb,An orb that shines beautifully in the dark.,Sells at the shop,7,0,0,0
+30062,etc_cs030062,Fox Fur,"Fine, glossy fox fur.",Sells at the shop,10,0,0,0
+30063,etc_cs030063,Pencil,A study essential. Good for sketching too.,Sells at the shop,9,0,0,0
+30064,etc_cs030064,Student ID,Proves which school and year you're in.,Sells at the shop,9,0,0,0
+30065,etc_cs030065,Eraser,Erases mistakes and anything you'd rather nobody read.,Sells at the shop,9,0,0,0
+30066,etc_cs030066,Mirror,A must-have for the girls. Some of the boys carry one too.,Sells at the shop,10,0,0,0
+30067,etc_cs030067,Stone Fragment,Easy to find in the cemetery.,Sells at the shop,10,0,0,0
+30068,etc_cs030068,Spirit Stone,"A stone left behind where someone died. Some call it a crystallized soul, others a trace of death.",Sells at the shop,10,0,0,0
+30069,etc_cs030069,Pumpkin Head,The pumpkin head Halloween wears. Take it away and Halloween can't see and staggers around.,Sells at the shop,9,0,0,0
+30070,etc_cs030070,Candle,A candle that lights up the dark. A must for a romantic evening.,Sells at the shop,7,0,0,0
+30071,etc_cs030071,Mask,Monsters use these to hide who they really are.,Sells at the shop,10,0,0,0
+30072,etc_cs030072,Rusted Cross,Evil ghosts often carry these. Some say it's soaked in poison.,Sells at the shop,10,0,0,0
+30073,etc_cs030073,Rosary,"Worn around Nine Fox's neck. Some say it's really prayer beads, not a rosary, and there are other theories too.",Sells at the shop,9,0,0,0
+30074,etc_cs030074,Foxfire,The fire Foxy uses as a light. The same flame Hitodama and Nine Fox throw when they attack.,Sells at the shop,7,0,0,0
 30075,etc_cs030075,Orb of Darkness,A jewel said to be the source of Megadeath's power. They also say you can make a pact with a demon through it.,Sells for more,11,0,0,0
-30076,etc_cs030076,Hair,Often found on the school floors. Beat Emily and you'll get lots.,Sells at the store,10,0,0,0
-30077,etc_cs030077,Eggshell,The shell Montal wears is the biggest eggshell in the world.,Sells at the store,11,0,0,0
-30078,etc_cs030078,Eyeball,Rumor has it eating one improves your eyesight.,Sells at the store,11,0,0,0
-30079,etc_cs030079,Frog's Braid,A servant frog's braid. Students bring one back from the fox cave as proof they passed the test of courage.,Sells at the store,11,0,0,0
-30080,etc_cs030080,Thigh Meat,Perfect for frying. Really tasty.,Sells at the store,11,0,0,0
-30081,etc_cs030081,Geta Sandals,"Hard to walk in until you're used to them, but a yukata and geta are the stylish way to spend the summer.",Sells at the store,9,0,0,0
-30082,etc_cs030082,Lucky Bag,"A bag marked ""Fortune"". Often sold in New Year sales.",Sells at the store,7,0,0,0
-30083,etc_cs030083,Jar,A jar for keeping pickled plums or miso.,Sells at the store,7,0,0,0
-30084,etc_cs030084,Cotton Candy,Yummy cotton candy. Some say the cloud Demp rides is really cotton candy.,Sells at the store,7,0,0,0
-30086,etc_cs030086,Sake Flask,The sake flask Kim Daegam carries.,Sells at the store,11,0,0,0
-30087,etc_cs030087,Silk,Fine-textured silk. Used for luxury clothing.,Sells at the store,7,0,0,0
-30088,etc_cs030088,Pearl,A gem often used in jewelry. One of the best gifts for confessing to a girl.,Sells at the store,11,0,0,0
-30089,etc_cs030089,Light Bulb,"Gives off a brighter light than a candle. Needs electricity, though.",Sells at the store,7,0,0,0
-30090,etc_cs030090,Sealing Chain,"A sealing chain, said to have been used to seal away the thousand-year fox. They say it can even seal away the one you love...",Sells at the store,10,0,0,0
-30091,etc_cs030091,Talisman,"A talisman with all sorts of uses. Watch out, Kurata sometimes sells fake ones!",Sells at the store,7,0,0,0
-30092,etc_cs030092,Kim Daegam's Hat,The hat Kim Daegam wears. Disguise yourself in it and maybe monsters won't attack you?,Sells at the store,11,0,0,0
-30093,etc_cs030093,Pure Star Shard,"A glittering crystal said to be Knowledge Fountain Water turned to crystal. The purer it is, the more it's worth.",Sells at the store,10,0,0,0
-30094,etc_cs030094,Sheet Music,Opera sheet music that summons the Phantom.,Sells at the store,9,0,0,0
-30095,etc_cs030095,Wizard of Oz Cover,"The cover of the book ""The Wizard of Oz"".",Sells at the store,9,0,0,0
-30096,etc_cs030096,Murder Case Report,A report on the investigation into the murder in the greenhouse.,Sells at the store,9,0,0,0
-30097,etc_cs030097,Council Volunteer Pass,"A volunteer pass given out for helping the Estiva Student Council (Suchong). It looks like a blood donor card, but it's no use for anything.",Sells at the store,9,0,0,0
-30098,etc_cs030098,Proof of Strength,A little statue shaped like a flexed bicep.,Sells at the store,10,0,0,0
+30076,etc_cs030076,Hair,Often found on the school floors. Beat Emily and you'll get lots.,Sells at the shop,10,0,0,0
+30077,etc_cs030077,Eggshell,The shell Montal wears is the biggest eggshell in the world.,Sells at the shop,11,0,0,0
+30078,etc_cs030078,Eyeball,Rumor has it eating one improves your eyesight.,Sells at the shop,11,0,0,0
+30079,etc_cs030079,Frog's Braid,A Lowborn Frog's braid. Students bring one back from the fox cave as proof they passed the test of courage.,Sells at the shop,11,0,0,0
+30080,etc_cs030080,Thigh Meat,Perfect for frying. Really tasty.,Sells at the shop,11,0,0,0
+30081,etc_cs030081,Geta Sandals,"Hard to walk in until you're used to them, but a yukata and geta are the stylish way to spend the summer.",Sells at the shop,9,0,0,0
+30082,etc_cs030082,Lucky Bag,"A bag marked ""Fortune"". Often sold in New Year sales.",Sells at the shop,7,0,0,0
+30083,etc_cs030083,Jar,A jar for keeping pickled plums or miso.,Sells at the shop,7,0,0,0
+30084,etc_cs030084,Cotton Candy,Yummy cotton candy. Some say the cloud Demp rides is really cotton candy.,Sells at the shop,7,0,0,0
+30086,etc_cs030086,Sake Flask,The sake flask Kim Daegam carries.,Sells at the shop,11,0,0,0
+30087,etc_cs030087,Silk,Fine-textured silk. Used for luxury clothing.,Sells at the shop,7,0,0,0
+30088,etc_cs030088,Pearl,A gem often used in jewelry. One of the best gifts for confessing to a girl.,Sells at the shop,11,0,0,0
+30089,etc_cs030089,Light Bulb,"Gives off a brighter light than a candle. Needs electricity, though.",Sells at the shop,7,0,0,0
+30090,etc_cs030090,Sealing Chain,"A sealing chain, said to have been used to seal away the thousand-year fox. They say it can even seal away the one you love...",Sells at the shop,10,0,0,0
+30091,etc_cs030091,Talisman,"A talisman with all sorts of uses. Watch out, Kurata sometimes sells fake ones!",Sells at the shop,7,0,0,0
+30092,etc_cs030092,Kim Daegam's Hat,The hat Kim Daegam wears. Disguise yourself in it and maybe monsters won't attack you?,Sells at the shop,11,0,0,0
+30093,etc_cs030093,Pure Star Shard,"A glittering crystal said to be Knowledge Fountain Water turned to crystal. The purer it is, the more it's worth.",Sells at the shop,10,0,0,0
+30094,etc_cs030094,Sheet Music,Opera sheet music that summons the Phantom.,Sells at the shop,9,0,0,0
+30095,etc_cs030095,Wizard of Oz Cover,"The cover of the book ""The Wizard of Oz"".",Sells at the shop,9,0,0,0
+30096,etc_cs030096,Murder Case Report,A report on the investigation into the murder in the greenhouse.,Sells at the shop,9,0,0,0
+30097,etc_cs030097,Council Volunteer Pass,"A volunteer pass given out for helping the Estiva Student Council (Suchong). It looks like a blood donor card, but it's no use for anything.",Sells at the shop,9,0,0,0
+30098,etc_cs030098,Proof of Strength,A little statue shaped like a flexed bicep.,Sells at the shop,10,0,0,0
 30099,etc_cs030099,Firecracker (red),A red firecracker for celebrations.,0,7,0,1,0
 30100,etc_cs030100,Firecracker (orange),An orange firecracker for celebrations.,0,7,0,1,0
 30101,etc_cs030101,Firecracker (yellow),A yellow firecracker for celebrations.,0,7,0,1,0
@@ -8581,120 +8581,120 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 30103,etc_cs030103,Firecracker (blue),A blue firecracker for celebrations.,0,7,0,1,0
 30104,etc_cs030104,Firecracker (indigo),An indigo firecracker for celebrations.,0,7,0,1,0
 30105,etc_cs030105,Firecracker (purple),A purple firecracker for celebrations.,0,7,0,1,0
-30106,etc_cs030106,Ratchu Antenna,The antenna on top of a Ratchu's head.,Sells at the store,10,0,0,0
-30107,etc_cs030107,Ratchu Fur,A Ratchu's pelt.,Sells at the store,10,0,0,0
-30108,etc_cs030108,Cigarettes,"Cigarettes. They're bad for your health, so good students keep their hands off.",Sells at the store,7,0,0,0
-30109,etc_cs030109,Hard Wood Chip,"A tough plant stem. Like a thorn, it's part of the stem that hardened.",Sells at the store,10,0,0,0
-30110,etc_cs030110,Steel Foxfire,"A lamp made of steel, like the one above Foxy's head. It can hold a foxfire.",Sells at the store,10,0,0,0
-30111,etc_cs030111,Kitchen Knife,"The kitchen knife that was stuck in Teddy's back. Too dull to cook with, but it looks fierce.",Sells at the store,10,0,0,0
-30112,etc_cs030112,Steel Thorn,"Part of a plant thorn that turned extremely hard. It's as hard as steel, hence ""Steel Thorn"".",Sells at the store,10,0,0,0
-30113,etc_cs030113,Iron Tableware,Tableware made of iron. Nobody knows whose it is.,Sells at the store,10,0,0,0
-30114,etc_cs030114,Wooden Bone,"A bone skillfully carved from wood. It doesn't look worth much as a sculpture, though.",Sells at the store,9,0,0,0
-30115,etc_cs030115,Wooden Skull,A skull skillfully carved from wood. So well made it's chilling.,Sells at the store,9,0,0,0
-30116,etc_cs030116,Ball Joint,A ball joint that makes a doll far more poseable.,Sells at the store,9,0,0,0
-30117,etc_cs030117,Doll Fragment,"A piece you get from beating a wooden doll. It's small, but something about it feels off.",Sells at the store,9,0,0,0
-30118,etc_cs030118,Blade Tail,"A tail shaped like a sharp sickle. It's every bit as sharp as it looks, and swinging it around carelessly will cut you. It's sharp enough to use as a weapon, so be very careful!",Sells at the store,11,0,0,0
-30119,etc_cs030119,Chain Letter,"It says: ""Whoever receives this letter must send a letter with exactly the same words to 7 people. If you don't, you will be cursed...""",Sells at the store,7,0,0,0
-30120,etc_cs030120,Kasa Hat,A kind of traditional wide-brimmed hat. Handy for keeping off the sun or the rain.,Sells at the store,9,0,0,0
-30121,etc_cs030121,Iron Nail,A thick nail made of iron. Usually used to fix things to a wall. The unusual uses...,Sells at the store,10,0,0,0
-30122,etc_cs030122,Shackles,For restraining someone. Sometimes used the wrong way...,Sells at the store,7,0,0,0
-30123,etc_cs030123,Spool,A spool wound with thick thread. It keeps the thread from getting all tangled up.,Sells at the store,9,0,0,0
-30124,etc_cs030124,Medicine Bottle,A small bottle of medicine. Made of brown glass so UV light won't spoil what's inside.,Sells at the store,11,0,0,0
-30125,etc_cs030125,Ectoplasm,"A thick, gooey fluid like gathered cigarette smoke. Sometimes it takes on a shape. Produced by paranormal phenomena.",Sells at the store,8,0,0,0
-30126,etc_cs030126,Whistle,"A plain white whistle. Hang it around your neck and blow, and someone (?) might show up.",Sells at the store,7,0,0,0
-30127,etc_cs030127,Flashy Leather,"A pelt with a mottled pattern. Nobody knows what animal it's from, but women love the flashy pattern.",Sells at the store,11,0,0,0
+30106,etc_cs030106,Ratchu Antenna,The antenna on top of a Ratchu's head.,Sells at the shop,10,0,0,0
+30107,etc_cs030107,Ratchu Fur,A Ratchu's pelt.,Sells at the shop,10,0,0,0
+30108,etc_cs030108,Cigarettes,"Cigarettes. They're bad for your health, so good students keep their hands off.",Sells at the shop,7,0,0,0
+30109,etc_cs030109,Hard Wood Chip,"A tough plant stem. Like a thorn, it's part of the stem that hardened.",Sells at the shop,10,0,0,0
+30110,etc_cs030110,Steel Foxfire,"A lamp made of steel, like the one above Foxy's head. It can hold a foxfire.",Sells at the shop,10,0,0,0
+30111,etc_cs030111,Kitchen Knife,"The kitchen knife that was stuck in Teddy's back. Too dull to cook with, but it looks fierce.",Sells at the shop,10,0,0,0
+30112,etc_cs030112,Steel Thorn,"Part of a plant thorn that turned extremely hard. It's as hard as steel, hence ""Steel Thorn"".",Sells at the shop,10,0,0,0
+30113,etc_cs030113,Iron Dish,A dish made of iron. Nobody knows whose it is.,Sells at the shop,10,0,0,0
+30114,etc_cs030114,Wooden Bone,"A bone skillfully carved from wood. It doesn't look worth much as a sculpture, though.",Sells at the shop,9,0,0,0
+30115,etc_cs030115,Wooden Skull,A skull skillfully carved from wood. So well made it's chilling.,Sells at the shop,9,0,0,0
+30116,etc_cs030116,Ball Joint,A ball joint that makes a doll far more poseable.,Sells at the shop,9,0,0,0
+30117,etc_cs030117,Doll Fragment,"A piece you get from beating a wooden doll. It's small, but something about it feels off.",Sells at the shop,9,0,0,0
+30118,etc_cs030118,Blade Tail,"A tail shaped like a sharp sickle. It's every bit as sharp as it looks, and swinging it around carelessly will cut you. It's sharp enough to use as a weapon, so be very careful!",Sells at the shop,11,0,0,0
+30119,etc_cs030119,Chain Letter,"It says: ""Whoever receives this letter must send a letter with exactly the same words to 7 people. If you don't, you will be cursed...""",Sells at the shop,7,0,0,0
+30120,etc_cs030120,Kasa Hat,A kind of traditional wide-brimmed hat. Handy for keeping off the sun or the rain.,Sells at the shop,9,0,0,0
+30121,etc_cs030121,Iron Nail,A thick nail made of iron. Usually used to fix things to a wall. The unusual uses...,Sells at the shop,10,0,0,0
+30122,etc_cs030122,Shackles,For restraining someone. Sometimes used the wrong way...,Sells at the shop,7,0,0,0
+30123,etc_cs030123,Spool,A spool wound with thick thread. It keeps the thread from getting all tangled up.,Sells at the shop,9,0,0,0
+30124,etc_cs030124,Medicine Bottle,A small bottle of medicine. Made of brown glass so UV light won't spoil what's inside.,Sells at the shop,11,0,0,0
+30125,etc_cs030125,Ectoplasm,"A thick, gooey fluid like gathered cigarette smoke. Sometimes it takes on a shape. Produced by paranormal phenomena.",Sells at the shop,8,0,0,0
+30126,etc_cs030126,Whistle,"A plain white whistle. Hang it around your neck and blow, and someone (?) might show up.",Sells at the shop,7,0,0,0
+30127,etc_cs030127,Flashy Pelt,"A pelt with a mottled pattern. Nobody knows what animal it's from, but women love the flashy pattern.",Sells at the shop,11,0,0,0
 30128,club_0001,Friendship Stone (Founding),An item for founding a club.,Found a club,10,0,0,0
 30129,club_0002,Friendship Stone (Level Up),An item for raising a club's level.,Club level up,10,0,0,0
 30130,club_0003,Friendship Stone (Emblem),An item for changing a club's emblem.,Change club emblem,10,0,0,0
 30131,club_0004,Friendship Stone (Rename),An item for renaming a club.,Rename club,10,0,0,0
-30132,etc_cs030132,Puppet Talisman,The talisman that was stuck on a Hoggy Puppet. The pattern looks different from the ones Kurata makes.,Sells at the store,9,0,0,0
-30133,etc_cs030133,Iron Joint,A Hoggy Puppet's joint. Looks very sturdy.,Sells at the store,10,0,0,0
+30132,etc_cs030132,Puppet Talisman,The talisman that was stuck on a Hoggy Puppet. The pattern looks different from the ones Kurata makes.,Sells at the shop,9,0,0,0
+30133,etc_cs030133,Iron Joint,A Hoggy Puppet's joint. Looks very sturdy.,Sells at the shop,10,0,0,0
 30134,etc_cs030134,Bag of Souls,"The bag the Puppet Master carried. It held the souls it collected to put into its own ""works"".",Sells for more,9,0,0,0
-30135,etc_cs030135,Cursed Talisman,A cursed talisman the Puppet Master carried. Used to control dolls.,Sells at the store,9,0,0,0
-30136,etc_cs030136,Guard's Armband,A symbol of a guard's authority.,Sells at the store,7,0,0,0
-30137,etc_cs030137,Wind Orb,An orb holding the power of the wind. They say it's where Kamaitachi gets its power to teleport.,Sells at the store,11,0,0,0
-30138,etc_cs030138,Cap Bomb,A cap bomb brats use for pranks. Throw it and it pops on impact. No aiming at people!,Sells at the store,7,0,0,0
-30139,etc_cs030139,Sulfur,"A lump of sulfur, used to make gunpowder. Element symbol S, atomic number 16, atomic mass 32.",Sells at the store,7,0,0,0
-30140,etc_cs030140,Chain,The chain that held the Prisoner. Looks really heavy.,Sells at the store,10,0,0,0
-30141,etc_cs030141,Salt,Salt the Zarukaburi gathered from all over. Rich in minerals.,Sells at the store,8,0,0,0
-30142,etc_cs030142,Colander,"The bamboo colander a Zarukaburi wore on its head. You could use it to sift grain from chaff, but that day will probably never come.",Sells at the store,8,0,0,0
-30143,etc_cs030143,Pork Belly,"Layers of meat and fat. Great boiled, great grilled, really tasty.",Sells at the store,11,0,0,0
-30144,etc_cs030144,Sausage,"A sausage made from Piggy meat. Looks delicious, but try not to think about how it was made.",Sells at the store,11,0,0,0
-30145,etc_cs030145,Tohoho Horn,The horn that grew from a Tohoho's head. No particular use.,Sells at the store,8,0,0,0
-30146,etc_cs030146,Tohoho Tongue,A Tohoho's long tongue. Gross colors and patterns.,Sells at the store,8,0,0,0
-30147,etc_cs030147,Siren,"The noisy siren from a Patrobo. Still looks usable, but prank people with it and the real police might come after you.",Sells at the store,7,0,0,0
-30148,etc_cs030148,Code of Conduct,"A book of a Patrobo's rules of conduct: how to discipline students, direct traffic, arrest criminals and more.",Sells at the store,9,0,0,0
-30149,etc_cs030149,Bandage,"A sloppily wrapped bandage. It's dirty, so you won't want to use it.",Sells at the store,7,0,0,0
-30150,etc_cs030150,Gregory's Heart,"A heart-shaped antique-style mechanical ornament. Even taken out, it keeps on ticking.",Sells at the store,10,0,0,0
-30151,etc_cs030151,Antique Control Device,"An antique control device. What it controls, and how, is a mystery.",Sells at the store,11,0,0,0
-30152,etc_cs030152,Antique Orb,"A round antique. If you hadn't noticed it was an antique, you might have played catch with it.",Sells at the store,11,0,0,0
-30153,etc_cs030153,Antique Screw,"An antique screw with an unusual star-shaped head. Never used in ordinary machines, only in antiques.",Sells at the store,11,0,0,0
-30154,etc_cs030154,Old Sheet Music,"Old, tattered sheet music. The notes are smudged, so you can't tell what piece it is.",Sells at the store,9,0,0,0
-30155,etc_cs030155,Music Box,"An empty music box case. Just the box, but it's pretty enough to decorate a room.",Sells at the store,9,0,0,0
-30156,etc_cs030156,Clock Hand,"A clock hand for the hours, minutes or seconds. Sharper than it looks, so mind your fingers.",Sells at the store,10,0,0,0
-30157,etc_cs030157,Strawberry Jelly,"Yummy-looking jelly. It's pink, so it's probably strawberry. Want to try it?",Sells at the store,8,0,0,0
-30158,etc_cs030158,Strawberry Juice,Pretty pink strawberry juice. What's in it is a mystery.,Sells at the store,8,0,0,0
-30159,etc_cs030159,Knight's Crest,The crest of a proud knight. It's cool enough to wear as a fashion item.,Sells at the store,10,0,0,0
-30160,etc_cs030160,Broken Spear,"The shattered pieces of a spear, good only for scrap iron. Even repaired, it's doubtful it would work as a weapon.",Sells at the store,10,0,0,0
-30161,etc_cs030161,Poison Shuriken,"The weapon ninja assassins are famous for, coated in poison to make it deadlier. Even a scratch can kill, so throwing it is risky too.",Sells at the store,10,0,0,0
-30162,etc_cs030162,Ninja Mask,"A mask a ninja wore. Sadly it doesn't fit, so you can't wear it.",Sells at the store,10,0,0,0
-30163,etc_cs030163,Futon,"A fluffy, warm cotton futon you could sleep well on.",Sells at the store,11,0,0,0
-30164,etc_cs030164,Turtle Shell,The tough shell that protects a turtle's back. Long ago people burned these and read fortunes from the cracks.,Sells at the store,11,0,0,0
-30165,etc_cs030165,Wheel,A sturdy-looking red wheel. Still looks perfectly usable.,Sells at the store,7,0,0,0
-30166,etc_cs030166,Torch of Darkness,"A torch burning with blue flame, the same as foxfire. It isn't hot, but it gives off such an eerie aura you won't want to touch it.",Sells at the store,7,0,0,0
-30167,etc_cs030167,Spider's Leg,"A Black Widow Spider's broken leg. It's a trophy, but it's gross.",Sells at the store,9,0,0,0
-30168,etc_cs030168,Spider Web,The woven net you always find where a spider lives. Spider silk is five times stronger than steel wire of the same thickness. Could you make something from it if you collected enough?,Sells at the store,9,0,0,0
-30169,etc_cs030169,Globe,A wonderful teaching tool that fires up students' sense of adventure and curiosity. Evil masterminds sometimes spin one around and gloat.,Sells at the store,9,0,0,0
-30170,etc_cs030170,Plastic Fragment,"A piece of some broken plastic thing. It seems to have had a picture on it, but you'd need to patiently put it back together to see.",Sells at the store,9,0,0,0
-30171,etc_cs030171,Old Manga,"An old manga that was apparently popular long ago. The pages have all yellowed, and the jokes are too dated to follow.",Sells at the store,9,0,0,0
-30172,etc_cs030172,Red Headband,The red headband of passion and fighting spirit that was tied around a Chair Fighter's head (?).,Sells at the store,7,0,0,0
-30173,etc_cs030173,Nunchaku,"The weapon the Chair Fighter used. Until you get really good, it hits your own head instead of the enemy's.",Sells at the store,7,0,0,0
-30174,etc_cs030174,Floating Tissue,"Apparently where a Dimensional Fish gets its power to fly. You might be able to fly with it, but nobody has managed yet.",Sells at the store,8,0,0,0
-30175,etc_cs030175,Fish Bone,A fish bone picked clean. A cat would love it.,Sells at the store,8,0,0,0
-30176,etc_cs030176,Black Ink,"Unlike the ordinary kind from the store, it has an eerie air about it. Write a chain letter with it and it might work wonders.",Sells at the store,8,0,0,0
-30177,etc_cs030177,Shadow Fragment,A shadow you can actually touch. Apparently part of a Shadow Beast's body.,Sells at the store,8,0,0,0
-30178,etc_cs030178,Torn Rag,"A ragged, filthy cloth you won't want to touch. Clean with it and things will only get dirtier.",Sells at the store,9,0,0,0
-30179,etc_cs030179,Broken Wooden Stick,The handle of a broken mop. Doesn't look like it would make a weapon.,Sells at the store,9,0,0,0
-30180,etc_cs030180,Red Ladder,"A ladder painted red. It looks like something for emergencies, but it doesn't seem very practical.",Sells at the store,7,0,0,0
-30181,etc_cs030181,Emergency Light Bulb,"It won't light without electricity, so whether it helps in an emergency is doubtful.",Sells at the store,7,0,0,0
-30182,etc_cs030182,Moon Fragment,A yellow crescent-shaped fragment.,Sells at the store,8,0,0,0
-30183,etc_cs030183,Quila Toenail,A sharp claw from a Quila's toe. Handle it carelessly and you'll get hurt.,Sells at the store,10,0,0,0
-30184,etc_cs030184,Crystal,"A glittering piece of quartz. A kind of gem, and it sells for a fair amount.",Sells at the store,10,0,0,0
-30185,etc_cs030185,Space Food,Rations for an alien army. It tastes like nothing an Earthling could imagine.,Sells at the store,8,0,0,0
-30186,etc_cs030186,Ray Gun,"A retro sci-fi weapon. It looks like a toy, but it really does fire a beam.",Sells at the store,8,0,0,0
-30187,etc_cs030187,Sunglasses,"The sunglasses the PTA ladies wear. They look cheap, but wearing them makes you way more intimidating.",Sells at the store,7,0,0,0
-30188,etc_cs030188,PTA Necktie,The necktie from the PTA uniform. Look closely and it seems cheap.,Sells at the store,7,0,0,0
-30189,etc_cs030189,Hair Curler,An essential for the ladies keeping their lovely wavy hair.,Sells at the store,7,0,0,0
-30190,etc_cs030190,Gold Ring,"A shiny gold ring, a big hit with the ladies in particular.",Sells at the store,7,0,0,0
-30191,etc_cs030191,Blazing Feather,A feather as bright red as a flame.,Sells at the store,7,0,0,0
-30192,etc_cs030192,Red Orb,A red orb with a mysterious glow. Could be made into an accessory.,Sells at the store,7,0,0,0
-30193,etc_cs030193,Pineapple,"The tropical fruit everyone loves. Used in cakes and desserts, and even as a pizza topping.",Sells at the store,7,0,0,0
-30194,etc_cs030194,Empty Sake Bottle,"It's empty. Good students or not, no drinking until you're an adult!",Sells at the store,7,0,0,0
-30195,etc_cs030195,Charred Scrap of Paper,"A scrap of paper that didn't fully burn. Something seems to be written on what's left, but the important part burned away.",Sells at the store,7,0,0,0
-30196,etc_cs030196,Scrap of Paper,A blank white sheet of paper.,Sells at the store,7,0,0,0
-30197,etc_cs030197,Red Paper,Red toilet paper.,Sells at the store,7,0,0,0
-30198,etc_cs030198,Blue Paper,Blue toilet paper.,Sells at the store,7,0,0,0
-30199,etc_cs030199,Black Cotton Candy,"Black cotton candy. It looks more like a clump of dust than candy, and isn't very appetizing.",Sells at the store,7,0,0,0
-30200,etc_cs030200,Dust Bunny,A clump of white dust. You find them wherever nobody has cleaned for ages.,Sells at the store,7,0,0,0
-30201,etc_cs030201,Chicken Foot,"High-protein food, just right for growing students. Tasty, easy to eat and very popular!",Sells at the store,7,0,0,0
-30202,etc_cs030202,Egg,"A high-protein complete food you can cook all sorts of ways. Some say eating too many is bad for you, though.",Sells at the store,7,0,0,0
-30203,etc_cs030203,Hard Tooth,"One of Rosie's hard teeth. Like a shark's, apparently a new one grows in as soon as one falls out.",Sells at the store,7,0,0,0
-30204,etc_cs030204,Clump of Flowers,"Something like a bouquet Rosie made from wildflowers with all her heart. Whatever it looks like, appreciate the thought.",Sells at the store,7,0,0,0
-30205,etc_cs030205,Sowol Academy Student ID,Proves you're a Sowol Academy student. Don't worry if the photo doesn't look like you.,Sells at the store,7,0,0,0
-30206,etc_cs030206,Naughty Book,"A naughty book passed around in secret among the boys. Wholesome, good students shouldn't have one.",Sells at the store,7,0,0,0
-30207,etc_cs030207,Sowol Academy Handbook,"The student handbook issued at Sowol Academy. It's packed with school rules, but few students have the time to actually read it.",Sells at the store,7,0,0,0
-30208,etc_cs030208,President's Secret Photo Book,"A photo book of Ruben Shepherd, president of the Sowol Academy Student Council, passed around in secret among the girls. Every photo was supposedly taken in secret, yet somehow he's looking right at the camera in all of them.",Sells at the store,7,0,0,0
-30209,etc_cs030209,Medal of Manliness,"A medal for real men, given to those who complete Stefano's training. The girls aren't impressed, though, so having one won't make you popular.",Sells at the store,7,0,0,0
-30210,etc_cs030210,Old Sowol Academy Student ID,A Sowol Academy student ID in the old design. The black-and-white photo and faded paper speak of the years gone by.,Sells at the store,7,0,0,0
-30211,etc_cs030211,Worn-Out Colored Pencil,"A well-used colored pencil, stamped with the seal of a maker that no longer exists.",Sells at the store,7,0,0,0
-30212,etc_cs030212,Tattered Indoor Shoes,"Old indoor shoes nobody wears anymore. They're so black with dirt it's hard to believe they were ever white, and they smell awful.",Sells at the store,9,0,0,0
-30213,etc_cs030213,Old Reference Book,"An old study guide that doesn't match today's curriculum. The yellowed pages are full of doodles, which says a lot about how keen its owner was to study.",Sells at the store,9,0,0,0
-30214,etc_cs030214,Wooden Joint,"A wooden doll's joint. It's gone brittle, so it can't be reused as material.",Sells at the store,9,0,0,0
-30215,etc_cs030215,Corn Stalk,"A corn stalk. Folk crafts made from them are called ""kibigara work"".",Sells at the store,9,0,0,0
+30135,etc_cs030135,Cursed Talisman,A cursed talisman the Puppet Master carried. Used to control dolls.,Sells at the shop,9,0,0,0
+30136,etc_cs030136,Guard's Armband,A symbol of a guard's authority.,Sells at the shop,7,0,0,0
+30137,etc_cs030137,Wind Orb,An orb holding the power of the wind. They say it's where Kamaitachi gets its power to teleport.,Sells at the shop,11,0,0,0
+30138,etc_cs030138,Cap Bomb,A cap bomb brats use for pranks. Throw it and it pops on impact. No aiming at people!,Sells at the shop,7,0,0,0
+30139,etc_cs030139,Sulfur,"A lump of sulfur, used to make gunpowder. Element symbol S, atomic number 16, atomic mass 32.",Sells at the shop,7,0,0,0
+30140,etc_cs030140,Chain,The chain that held the Prisoner. Looks really heavy.,Sells at the shop,10,0,0,0
+30141,etc_cs030141,Salt,Salt the Zarukaburi gathered from all over. Rich in minerals.,Sells at the shop,8,0,0,0
+30142,etc_cs030142,Colander,"The bamboo colander a Zarukaburi wore on its head. You could use it to sift grain from chaff, but that day will probably never come.",Sells at the shop,8,0,0,0
+30143,etc_cs030143,Pork Belly,"Layers of meat and fat. Great boiled, great grilled, really tasty.",Sells at the shop,11,0,0,0
+30144,etc_cs030144,Sausage,"A sausage made from Piggy meat. Looks delicious, but try not to think about how it was made.",Sells at the shop,11,0,0,0
+30145,etc_cs030145,Tohoho Horn,The horn that grew from a Tohoho's head. No particular use.,Sells at the shop,8,0,0,0
+30146,etc_cs030146,Tohoho Tongue,A Tohoho's long tongue. Gross colors and patterns.,Sells at the shop,8,0,0,0
+30147,etc_cs030147,Siren,"The noisy siren from a Patrobo. Still looks usable, but prank people with it and the real police might come after you.",Sells at the shop,7,0,0,0
+30148,etc_cs030148,Code of Conduct,"A book of a Patrobo's rules of conduct: how to discipline students, direct traffic, arrest criminals and more.",Sells at the shop,9,0,0,0
+30149,etc_cs030149,Bandage,"A sloppily wrapped bandage. It's dirty, so you won't want to use it.",Sells at the shop,7,0,0,0
+30150,etc_cs030150,Gregory's Heart,"A heart-shaped antique-style mechanical ornament. Even taken out, it keeps on ticking.",Sells at the shop,10,0,0,0
+30151,etc_cs030151,Antique Control Device,"An antique control device. What it controls, and how, is a mystery.",Sells at the shop,11,0,0,0
+30152,etc_cs030152,Antique Orb,"A round antique. If you hadn't noticed it was an antique, you might have played catch with it.",Sells at the shop,11,0,0,0
+30153,etc_cs030153,Antique Screw,"An antique screw with an unusual star-shaped head. Never used in ordinary machines, only in antiques.",Sells at the shop,11,0,0,0
+30154,etc_cs030154,Old Sheet Music,"Old, tattered sheet music. The notes are smudged, so you can't tell what piece it is.",Sells at the shop,9,0,0,0
+30155,etc_cs030155,Music Box,"An empty music box case. Just the box, but it's pretty enough to decorate a room.",Sells at the shop,9,0,0,0
+30156,etc_cs030156,Clock Hand,"A clock hand for the hours, minutes or seconds. Sharper than it looks, so mind your fingers.",Sells at the shop,10,0,0,0
+30157,etc_cs030157,Strawberry Jelly,"Yummy-looking jelly. It's pink, so it's probably strawberry. Want to try it?",Sells at the shop,8,0,0,0
+30158,etc_cs030158,Strawberry Juice,Pretty pink strawberry juice. What's in it is a mystery.,Sells at the shop,8,0,0,0
+30159,etc_cs030159,Knight's Crest,The crest of a proud knight. It's cool enough to wear as a fashion item.,Sells at the shop,10,0,0,0
+30160,etc_cs030160,Broken Spear,"The shattered pieces of a spear, good only for scrap iron. Even repaired, it's doubtful it would work as a weapon.",Sells at the shop,10,0,0,0
+30161,etc_cs030161,Poison Shuriken,"The weapon ninja assassins are famous for, coated in poison to make it deadlier. Even a scratch can kill, so throwing it is risky too.",Sells at the shop,10,0,0,0
+30162,etc_cs030162,Ninja Mask,"A mask a ninja wore. Sadly it doesn't fit, so you can't wear it.",Sells at the shop,10,0,0,0
+30163,etc_cs030163,Futon,"A fluffy, warm cotton futon you could sleep well on.",Sells at the shop,11,0,0,0
+30164,etc_cs030164,Turtle Shell,The tough shell that protects a turtle's back. Long ago people burned these and read fortunes from the cracks.,Sells at the shop,11,0,0,0
+30165,etc_cs030165,Wheel,A sturdy-looking red wheel. Still looks perfectly usable.,Sells at the shop,7,0,0,0
+30166,etc_cs030166,Torch of Darkness,"A torch burning with blue flame, the same as foxfire. It isn't hot, but it gives off such an eerie aura you won't want to touch it.",Sells at the shop,7,0,0,0
+30167,etc_cs030167,Spider's Leg,"A Black Widow Spider's broken leg. It's a trophy, but it's gross.",Sells at the shop,9,0,0,0
+30168,etc_cs030168,Spider Web,The woven net you always find where a spider lives. Spider silk is five times stronger than steel wire of the same thickness. Could you make something from it if you collected enough?,Sells at the shop,9,0,0,0
+30169,etc_cs030169,Globe,A wonderful teaching tool that fires up students' sense of adventure and curiosity. Evil masterminds sometimes spin one around and gloat.,Sells at the shop,9,0,0,0
+30170,etc_cs030170,Plastic Fragment,"A piece of some broken plastic thing. It seems to have had a picture on it, but you'd need to patiently put it back together to see.",Sells at the shop,9,0,0,0
+30171,etc_cs030171,Old Manga,"An old manga that was apparently popular long ago. The pages have all yellowed, and the jokes are too dated to follow.",Sells at the shop,9,0,0,0
+30172,etc_cs030172,Red Headband,The red headband of passion and fighting spirit that was tied around a Chair Fighter's head (?).,Sells at the shop,7,0,0,0
+30173,etc_cs030173,Nunchaku,"The weapon Chair Fighters use. Until you get really good, it hits your own head instead of the enemy's.",Sells at the shop,7,0,0,0
+30174,etc_cs030174,Floating Tissue,"Apparently where a Dimensional Fish gets its power to fly. You might be able to fly with it, but nobody has managed yet.",Sells at the shop,8,0,0,0
+30175,etc_cs030175,Fish Bone,A fish bone picked clean. A cat would love it.,Sells at the shop,8,0,0,0
+30176,etc_cs030176,Black Ink,"Unlike the ordinary kind from a shop, it has an eerie air about it. Write a chain letter with it and it might work wonders.",Sells at the shop,8,0,0,0
+30177,etc_cs030177,Shadow Fragment,A shadow you can actually touch. Apparently part of a Shadow Beast's body.,Sells at the shop,8,0,0,0
+30178,etc_cs030178,Torn Rag,"A ragged, filthy cloth you won't want to touch. Clean with it and things will only get dirtier.",Sells at the shop,9,0,0,0
+30179,etc_cs030179,Broken Wooden Stick,The handle of a broken mop. Doesn't look like it would make a weapon.,Sells at the shop,9,0,0,0
+30180,etc_cs030180,Red Ladder,"A ladder painted red. It looks like something for emergencies, but it doesn't seem very practical.",Sells at the shop,7,0,0,0
+30181,etc_cs030181,Emergency Light Bulb,"It won't light without electricity, so whether it helps in an emergency is doubtful.",Sells at the shop,7,0,0,0
+30182,etc_cs030182,Moon Fragment,A yellow crescent-shaped fragment.,Sells at the shop,8,0,0,0
+30183,etc_cs030183,Quila Claw,A sharp claw from a Quila's toe. Handle it carelessly and you'll get hurt.,Sells at the shop,10,0,0,0
+30184,etc_cs030184,Crystal,"A glittering piece of quartz. A kind of gem, and it sells for a fair amount.",Sells at the shop,10,0,0,0
+30185,etc_cs030185,Space Food,Rations for an alien army. It tastes like nothing an Earthling could imagine.,Sells at the shop,8,0,0,0
+30186,etc_cs030186,Ray Gun,"A retro sci-fi weapon. It looks like a toy, but it really does fire a beam.",Sells at the shop,8,0,0,0
+30187,etc_cs030187,Sunglasses,"The sunglasses the PTA ladies wear. They look cheap, but wearing them makes you way more intimidating.",Sells at the shop,7,0,0,0
+30188,etc_cs030188,PTA Necktie,The necktie from the PTA uniform. Look closely and it seems cheap.,Sells at the shop,7,0,0,0
+30189,etc_cs030189,Hair Curler,An essential for the ladies keeping their lovely wavy hair.,Sells at the shop,7,0,0,0
+30190,etc_cs030190,Gold Ring,"A shiny gold ring, a big hit with the ladies in particular.",Sells at the shop,7,0,0,0
+30191,etc_cs030191,Blazing Feather,A feather as bright red as a flame.,Sells at the shop,7,0,0,0
+30192,etc_cs030192,Red Orb,A red orb with a mysterious glow. Could be made into an accessory.,Sells at the shop,7,0,0,0
+30193,etc_cs030193,Pineapple,"The tropical fruit everyone loves. Used in cakes and desserts, and even as a pizza topping.",Sells at the shop,7,0,0,0
+30194,etc_cs030194,Empty Sake Bottle,"It's empty. Good students or not, no drinking until you're an adult!",Sells at the shop,7,0,0,0
+30195,etc_cs030195,Charred Scrap of Paper,"A scrap of paper that didn't fully burn. Something seems to be written on what's left, but the important part burned away.",Sells at the shop,7,0,0,0
+30196,etc_cs030196,Scrap of Paper,A blank white sheet of paper.,Sells at the shop,7,0,0,0
+30197,etc_cs030197,Red Paper,Red toilet paper.,Sells at the shop,7,0,0,0
+30198,etc_cs030198,Blue Paper,Blue toilet paper.,Sells at the shop,7,0,0,0
+30199,etc_cs030199,Black Cotton Candy,"Black cotton candy. It looks more like a clump of dust than candy, and isn't very appetizing.",Sells at the shop,7,0,0,0
+30200,etc_cs030200,Dust Bunny,A clump of white dust. You find them wherever nobody has cleaned for ages.,Sells at the shop,7,0,0,0
+30201,etc_cs030201,Chicken Leg,"High-protein food, just right for growing students. Tasty, easy to eat and very popular!",Sells at the shop,7,0,0,0
+30202,etc_cs030202,Egg,"A high-protein complete food you can cook all sorts of ways. Some say eating too many is bad for you, though.",Sells at the shop,7,0,0,0
+30203,etc_cs030203,Hard Tooth,"One of Rosie's hard teeth. Like a shark's, apparently a new one grows in as soon as one falls out.",Sells at the shop,7,0,0,0
+30204,etc_cs030204,Clump of Flowers,"Something like a bouquet Rosie made from wildflowers with all its heart. Whatever it looks like, appreciate the thought.",Sells at the shop,7,0,0,0
+30205,etc_cs030205,Sowol Academy Student ID,Proves you're a Sowol Academy student. Don't worry if the photo doesn't look like you.,Sells at the shop,7,0,0,0
+30206,etc_cs030206,Naughty Book,"A naughty book passed around in secret among the boys. Wholesome, good students shouldn't have one.",Sells at the shop,7,0,0,0
+30207,etc_cs030207,Sowol Academy Handbook,"The student handbook issued at Sowol Academy. It's packed with school rules, but few students have the time to actually read it.",Sells at the shop,7,0,0,0
+30208,etc_cs030208,President's Secret Photo Book,"A photo book of Ruben Shepherd, president of the Sowol Academy Student Council, passed around in secret among the girls. Every photo was supposedly taken in secret, yet somehow he's looking right at the camera in all of them.",Sells at the shop,7,0,0,0
+30209,etc_cs030209,Medal of Manliness,"A medal for real men, given to those who complete Stefano's training. The girls aren't impressed, though, so having one won't make you popular.",Sells at the shop,7,0,0,0
+30210,etc_cs030210,Old Sowol Academy Student ID,A Sowol Academy student ID in the old design. The black-and-white photo and faded paper speak of the years gone by.,Sells at the shop,7,0,0,0
+30211,etc_cs030211,Worn-Out Colored Pencil,"A well-used colored pencil, stamped with the seal of a maker that no longer exists.",Sells at the shop,7,0,0,0
+30212,etc_cs030212,Tattered Indoor Shoes,"Old indoor shoes nobody wears anymore. They're so black with dirt it's hard to believe they were ever white, and they smell awful.",Sells at the shop,9,0,0,0
+30213,etc_cs030213,Old Reference Book,"An old study guide that doesn't match today's curriculum. The yellowed pages are full of doodles, which says a lot about how keen its owner was to study.",Sells at the shop,9,0,0,0
+30214,etc_cs030214,Wooden Joint,"A wooden doll's joint. It's gone brittle, so it probably can't be reused as material.",Sells at the shop,9,0,0,0
+30215,etc_cs030215,Corn Stalk,"A corn stalk. Folk crafts made from them are called ""kibigara work"".",Sells at the shop,9,0,0,0
 30216,etc_cs030216,Estiva Bus Ticket,A ticket for the bus from Estiva to the other schools.,Lets you ride a bus,9,0,0,0
 30217,etc_cs030217,Sowol Bus Ticket,A ticket for the bus from Sowol Academy to the other schools.,Lets you ride a bus,9,0,0,0
 30218,etc_cs030218,Common Bus Ticket,A ticket for the bus to the other schools.,Lets you ride a bus,9,0,0,0
-30219,etc_cs030207,A Certain Member's Notebook,A notebook that looks like it belongs to a member of some group. Someone must have dropped it.,Sells at the store,8,0,0,0
+30219,etc_cs030207,A Certain Member's Notebook,A notebook that looks like it belongs to a member of some group. Someone must have dropped it.,Sells at the shop,8,0,0,0
 30220,etc_cs030209,A Certain Executive's Medal,A medal that looks like a must-have for an executive of some group. Someone must have dropped it.,Sells for more,8,0,0,0
 30221,qe000010,Thick Needle,A thick needle for sewing.,Sells for more,7,0,0,0
 30222,qe000011,Thick Spool,A spool wound with thick sewing thread.,Sells for more,9,0,0,0
@@ -8705,14 +8705,14 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 39004,etc_cs039004,Ru,"Collect the five colored balls ""Yo"", ""-"", ""Gu"", ""Ru"" and ""!"" and trade them for a Random Box!",Password,10,0,0,0
 39005,etc_cs039005,!,"Collect the five colored balls ""Yo"", ""-"", ""Gu"", ""Ru"" and ""!"" and trade them for a Random Box!",Password,11,0,0,0
 39006,etc_cs039006,NDS Coupon,Collect lots of these coupons and win a prize depending on your rank.,A Korean event item,9,0,0,0
-39007,etc_cs039007,Center Exam Question Sheet,A mysterious document said to have come from a mysterious other world. Give 10 to Anna and get a Random Box.,A Korean event item,7,0,0,0
+39007,etc_cs039007,Entrance Exam Question Sheet,A mysterious document said to have come from a mysterious other world. Give 10 to Anna and get a Random Box.,A Korean event item,7,0,0,0
 39008,etc_cs039008,Red Stocking,"A stocking for Christmas presents<br>(The event has ended. It disappears on January 18, 2007.)",Trade for a present,7,1,0,0
 39009,etc_cs039009,Valentine Ring,Did Saint Valentine drop this while visiting to bless the school? Give it to Anna or Nana in the schoolyard!,Trade for a present,10,0,0,0
 39999,etc_cs039999,Pumpkin Seeds,Crack open the pumpkin seeds to call a friend to you right away.,Calls a friend,10,0,0,0
-39010,etc_cs039010,Vic,"Collect all four, ""Vic"", ""Tory"", ""Ja"" and ""Pan"", and give them to Anna in the schoolyard!<br>(Note: can no longer be exchanged after July 13, 2006, and disappears on July 20.)",Trade for a present,7,0,0,0
-39011,etc_cs039011,Tory,"Collect all four, ""Vic"", ""Tory"", ""Ja"" and ""Pan"", and give them to Anna in the schoolyard!<br>(Note: can no longer be exchanged after July 13, 2006, and disappears on July 20.)",Trade for a present,8,0,0,0
-39012,etc_cs039012,Ja,"Collect all four, ""Vic"", ""Tory"", ""Ja"" and ""Pan"", and give them to Anna in the schoolyard!<br>(Note: can no longer be exchanged after July 13, 2006, and disappears on July 20.)",Trade for a present,9,0,0,0
-39013,etc_cs039013,Pan,"Collect all four, ""Vic"", ""Tory"", ""Ja"" and ""Pan"", and give them to Anna in the schoolyard!<br>(Note: can no longer be exchanged after July 13, 2006, and disappears on July 20.)",Trade for a present,10,0,0,0
+39010,etc_cs039010,Vic,"Collect all four, ""Vic"", ""Tory"", ""Ja"" and ""Pan"", and give them to Anna in the schoolyard!<br>(Note: can no longer be exchanged from July 13, 2006, and disappears on July 20.)",Trade for a present,7,0,0,0
+39011,etc_cs039011,Tory,"Collect all four, ""Vic"", ""Tory"", ""Ja"" and ""Pan"", and give them to Anna in the schoolyard!<br>(Note: can no longer be exchanged from July 13, 2006, and disappears on July 20.)",Trade for a present,8,0,0,0
+39012,etc_cs039012,Ja,"Collect all four, ""Vic"", ""Tory"", ""Ja"" and ""Pan"", and give them to Anna in the schoolyard!<br>(Note: can no longer be exchanged from July 13, 2006, and disappears on July 20.)",Trade for a present,9,0,0,0
+39013,etc_cs039013,Pan,"Collect all four, ""Vic"", ""Tory"", ""Ja"" and ""Pan"", and give them to Anna in the schoolyard!<br>(Note: can no longer be exchanged from July 13, 2006, and disappears on July 20.)",Trade for a present,10,0,0,0
 39014,club_0004,EX Friendship Stone (Rename),An item for renaming a club. Rumor has it you're more likely to think of a good name than with the normal one.,Rename club,10,0,0,0
 39015,etc_cs039014,Scissors,Lets you play rock-paper-scissors with Anna and Nana.<br>Word is you get a present whether you win or lose?,Throws scissors,9,0,0,0
 39016,etc_cs039015,Rock,Lets you play rock-paper-scissors with Anna and Nana.<br>Word is you get a present whether you win or lose?,Throws rock,9,0,0,0
