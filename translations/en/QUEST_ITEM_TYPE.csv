@@ -52,7 +52,7 @@ index,quest_item_id,code,name,description
 50,61,qe000061,Pearl,A beautifully shining pearl.
 51,62,qe000062,Sweet-Scented Face Powder,A pretty pink powder. It smells lovely.
 52,63,qe000063,Secret Note,Mao Xiaoping 710-0906 / Johnny 710-1264
-53,64,qe000064,Certificate of Labour,A document certifying the work of the Flunky Frogs. It is made of old-fashioned paper.
+53,64,qe000064,Certificate of Labour,A document certifying the work of the Lowborn Frogs. It is made of old-fashioned paper.
 54,65,qe000065,Gochujang,A spicy-tasting condiment. Its redness tells you all about the heat.
 55,66,qe000066,Chain Letter,A letter saying that whoever receives it will suffer misfortune unless they send the same words on to someone else. Whether that is true is still unknown.
 56,67,qe000067,Opera Sheet Music,Sheet music for an opera rumored to summon the Phantom.
@@ -77,7 +77,7 @@ index,quest_item_id,code,name,description
 75,86,qe000086,Spirit Stone,Spirit stone.
 76,87,qe000087,Pumpkin Head,Pumpkin Head
 77,88,qe000088,Gift Ribbon,Used for wrapping things up.
-78,89,qe000089,Frog's Braid,A Flunky Frog's braided hair.
+78,89,qe000089,Frog's Braid,A Lowborn Frog's braided hair.
 79,90,qe000090,Orb of Darkness,Orb of darkness.
 80,91,qe000091,Firewood,Firewood you can burn as fuel.
 81,92,qe000092,Anmonera Horn,An Anmonera's horn.
@@ -201,7 +201,7 @@ index,quest_item_id,code,name,description
 199,210,qe000210,Poetry Collection,The collection of poems Meiyen likes to read.
 200,211,qe000211,Meiyen's Love Letter,The love letter Meiyen wrote to Hoyang.
 201,212,qe000212,Secret Letter,A letter sealed tight with wax.
-202,213,qe000213,Ruben Shepherd's Note,"Scrawled in wobbly handwriting: ""Ask Shin Sohyun for the details..."""
+202,213,qe000213,Ruben Shepard's Note,"Scrawled in wobbly handwriting: ""Ask Shin Sohyun for the details..."""
 203,214,qe000214,Latest Model Mobile Phone,"The latest model: a small, practical mobile phone."
 204,215,qe000215,Digital Camera,An ordinary digital camera.
 205,216,qe000216,Sowol News Writer List,A printout listing the people writing for the next issue and what their articles are about.
