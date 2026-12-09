@@ -10,29 +10,29 @@ index,fmt,af8,id_len,id_code,s1,s2
 8,B,206,7,Svr0103,Notice,"Your game client is out of date, so the game can't start.<br>Please download and install the latest version, then try again. ($1)"
 9,B,301,7,Log0003,Already Connected,You're connected somewhere else. Disconnect that session?
 10,B,302,7,Log0022,Character Will Be Deleted,Making a new character deletes your current one. Continue?
-11,B,303,7,Log0004,,<br><br>Welcome to Yogurting!<br><br>Please enter your Attraction ID<br>and password!
+11,B,303,7,Log0004,,<br><br>Welcome to Yogurting!<br><br>Enter your Attraction ID<br>and password!
 12,B,304,7,Log0023,,You're already connected. Disconnect and log in?
-13,B,305,7,Log0001,,Your Attraction ID or password is <br>incorrect.<br>Please check and try again.
-14,B,306,7,Log0002,,Your Attraction ID or password is <br>incorrect.<br>Please check and try again.
+13,B,305,7,Log0001,,Wrong Attraction ID<br>or password.<br>Please check and try again.
+14,B,306,7,Log0002,,Wrong Attraction ID<br>or password.<br>Please check and try again.
 15,B,307,7,Log0024,,"The world is busy right now,<br>so responses are slow."
 16,B,308,7,Log0025,,Can't connect.<br>Please wait a little while and try again.
 17,B,309,7,Log0005,,Only testers can connect right now.
 18,B,310,7,Log0006,,"The trial period has ended. If you used quick registration, please complete full registration. If you registered a trial ID before 2006/07/12, please create a new ID."
-19,B,311,7,Log0007,,This account is being deleted<br>and can't be used.
+19,B,311,7,Log0007,,This account is being<br>deleted and can't be used.
 20,B,312,7,Log0008,,Can't connect to the world.
-21,B,313,7,Log0009,,No response.<br>The connection is lagging.
+21,B,313,7,Log0009,,No response.<br>Connection is slow.
 22,B,314,7,Log0010,,There are no worlds<br>available right now.
-23,B,315,7,Log0011,,The connection to the<br>game server was lost.
-24,B,316,7,Log0012,,Can't connect to the<br>game server.
-25,B,317,7,Log0013,,Can't connect to the<br>world.
+23,B,315,7,Log0011,,Lost connection to<br>the game server.
+24,B,316,7,Log0012,,Can't reach the<br>game server.
+25,B,317,7,Log0013,,Can't reach<br>the world.
 26,B,318,7,Log0014,,"Wait!<br>If you make a new character,<br>this one will disappear!!"
 27,B,319,7,Log0015,,$1 people are waiting to connect to the server.
 28,B,320,7,Log0016,,We're checking your Attraction ID<br>at your request.<br>Please try connecting again later.
 29,B,321,7,Log0017,,"To play Yogurting, please log in on the official site first."
-30,B,322,7,Log0018,,The wrong password was entered<br>5 or more times!<br>Please log in on the<br>official Yogurting site to check.
+30,B,322,7,Log0018,,Wrong password entered<br>5 or more times!<br>Please log in on the<br>official site and check.
 31,B,323,7,Log0019,,"Sorry, players under 12<br>can't connect!<br>Come play Yogurting<br>once you turn 12!"
-32,B,324,7,Log0020,,You can play Yogurting<br>with a parent's or guardian's consent.<br>Please visit the official site<br>for details.
-33,B,325,7,Log0021,,An unknown problem<br>has occurred.<br>Sorry for the trouble. Please visit the official site<br>and contact the Web Help Desk.
+32,B,324,7,Log0020,,You can play Yogurting<br>with a guardian's consent.<br>Please visit the official site<br>for details.
+33,B,325,7,Log0021,,An unknown problem<br>has occurred.<br>Please visit the official site<br>and contact the Web Help Desk.
 34,B,326,7,Log0026,Waiting to Connect,$1 people are waiting to connect.
 35,B,327,7,Log0027,,<br><br><br><br>Connecting to<br>Yogurting
 36,B,337,7,Log0028,Waiting to Connect,Estimated time until you connect: $1 seconds.
