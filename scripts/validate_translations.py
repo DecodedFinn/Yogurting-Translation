@@ -15,12 +15,16 @@ Checks per file:
     can't get edited by accident
   - no U+FFFD replacement characters (encoding corruption)
   - known hard character limits (see CHARACTER_LIMITS.md) aren't exceeded
+  - runtime placeholders ($1, $2, %s, %d) in a translated cell match the
+    source cell's, so the client still has something to substitute into.
+    <br> is not checked: adding a line break to fit a box is legitimate.
 
 Soft/inferred limits from CHARACTER_LIMITS.md are reported as warnings, not
 failures, since they're not confirmed client buffer sizes.
 """
 
 import csv
+import re
 import sys
 from pathlib import Path
 
@@ -56,7 +60,8 @@ TRANSLATABLE_COLUMNS = {
     "MATCHING_EMOTICON": {"text"},
     "MATCHING_EMOTION": {"name"},
     "MATCHING_FACE": {"name"},
-    "MATCHING_SYS_MSG": {"id_code", "s1", "s2"},
+    # id_code is a key (Eng0201, Srv0001, Club0101 ...), not text: locked.
+    "MATCHING_SYS_MSG": {"s1", "s2"},
     "MATCHING_UNIQUEMON_SPECIAL_EFFECT": {"name"},
     "MON": {"name"},
     "MONSTER_BASIS": {"name"},
@@ -95,6 +100,16 @@ HARD_LIMITS = {
     ("MATCHING_EMOTICON", "text"): 255,
     ("MON", "name"): 32,
     ("MONSTER_BASIS", "name"): 32,
+    # LuGameEngineDX9 FUN_101574f0: an int, then three GetWordString reads
+    # into wchar[33], wchar[129] and the message buffer. The row is copied
+    # into the table with a fixed 0x94A bytes (0x252 dwords + 2), which is
+    # 4 + 66 + 258 + 2050: the message buffer is wchar[1025], so 1024
+    # characters (Ghidra's [1030] runs on into stack padding). Past 1029 the
+    # message reaches the loader's row counter (local_1a4) and the client
+    # stops reading the table, like ENITEM_TYPE.extra.
+    ("MATCHING_SYS_MSG", "id_code"): 32,
+    ("MATCHING_SYS_MSG", "s1"): 128,
+    ("MATCHING_SYS_MSG", "s2"): 1024,
 }
 
 # Inferred/ambiguous limits -- reported as warnings only, never fail CI.
@@ -106,10 +121,12 @@ SOFT_LIMITS = {
     ("ITEM_BYUL_TYPE", "desc"): 1045,
     ("LOBBY", "name"): 28,
     ("LOBBY", "desc"): 128,
-    ("MATCHING_SYS_MSG", "id_code"): 32,
-    ("MATCHING_SYS_MSG", "s1"): 128,
-    ("MATCHING_SYS_MSG", "s2"): 1029,
 }
+
+
+# Substituted by the client at runtime ($1 in MATCHING_SYS_MSG, %s/%d in
+# printf-style strings). Each must survive translation.
+PLACEHOLDER_RE = re.compile(r"\$\d+|%[sd]")
 
 
 def read_csv(path):
@@ -175,6 +192,24 @@ def validate_file(pr_path):
     if mojibake_rows:
         errors.append(f"replacement character (U+FFFD) found at rows {mojibake_rows[:10]} -- "
                        f"usually a sign of an encoding mismatch when the file was saved")
+
+    placeholder_mismatch = []
+    for col_idx, col_name in enumerate(pr_header):
+        if col_name not in translatable:
+            continue
+        for i in range(n):
+            if col_idx >= len(pr_rows[i]) or col_idx >= len(src_rows[i]):
+                continue
+            want = sorted(PLACEHOLDER_RE.findall(src_rows[i][col_idx]))
+            got = sorted(PLACEHOLDER_RE.findall(pr_rows[i][col_idx]))
+            if want != got:
+                placeholder_mismatch.append((i, col_name, want, got))
+    for i, col_name, want, got in placeholder_mismatch[:15]:
+        errors.append(f"row {i} column '{col_name}' has placeholders {got or '(none)'}, the "
+                       f"source has {want or '(none)'} -- the client substitutes into these, "
+                       f"so keep each one")
+    if len(placeholder_mismatch) > 15:
+        errors.append(f"... and {len(placeholder_mismatch) - 15} more placeholder mismatch(es)")
 
     for col_idx, col_name in enumerate(pr_header):
         hard_cap = HARD_LIMITS.get((table, col_name))
