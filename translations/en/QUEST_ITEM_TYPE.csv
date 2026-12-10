@@ -20,12 +20,12 @@ index,quest_item_id,code,name,description
 18,19,qe000019,Paige's Star Mark,
 19,20,qe000020,Bianca's Star Mark,
 20,21,qe000021,Riez's Star Mark,
-21,22,qe000022,Somunyan's Star Mark,
+21,22,qe000022,Somunyang's Star Mark,
 22,23,qe000023,Mao Xiaoping's Star Mark,
 23,24,qe000024,Paige's Letter of Recommendation,
-24,25,qe000025,Shitoumaru's Reference Letter,
+24,25,qe000025,Yochimaru's Reference Letter,
 25,26,qe000026,Riez's Letter of Recommendation,
-26,27,qe000027,Somunyan's Reference Letter,
+26,27,qe000027,Somunyang's Reference Letter,
 27,28,qe000028,Mao Xiaoping's Reference Letter,
 28,39,qe000039,Glowing Antenna,The antenna that grows from a Ratchu's forehead. It contains a luminous substance and shines brightly in the dark.
 29,40,qe000040,Geto's Horn,The green horn attached to Geto's head. It has no particular use.
@@ -84,7 +84,7 @@ index,quest_item_id,code,name,description
 82,93,qe000093,Fine Crocodile Leather,Crocodile leather that looks expensive. Bianca-sensei uses it when she makes crocodile-leather handbags.
 83,94,qe000094,Estiva Student ID,
 84,95,qe000095,Zero-Seven's Skull,A skull obtained by defeating Zero-Seven.
-85,96,qe000096,Zero Seven's Bone,A Zero Seven's bone.
+85,96,qe000096,Zero-Seven's Bone,A Zero-Seven's bone.
 86,97,qe000097,Scrap of Paper,A scrap of paper you get from defeating Soso.
 87,98,qe000098,Frog's Eyeball,A frog's eyeball you get from defeating Croco. Collect them and you can supposedly see souls...
 88,99,qe000099,Dirty Hair,"Emily's hair. Anda says he is collecting it to make a cursed doll, but..."
@@ -93,7 +93,7 @@ index,quest_item_id,code,name,description
 91,102,qe000102,Fine Fox Fur,Fox fur that looks expensive.
 92,103,qe000103,Fine Silk,Silk that looks expensive.
 93,104,qe000104,Wolf's Leg,A wolf's leg.
-94,105,qe000105,Wolf Meat,Wolf meat. Shitoumaru apparently grills it and eats it with soy sauce.
+94,105,qe000105,Wolf Meat,Wolf meat. Yochimaru apparently grills it and eats it with soy sauce.
 95,106,qe000106,"Part of ""The Wizard of Oz""","A torn piece of ""The Wizard of Oz"". Collect these to restore the book."
 96,107,qe000107,,
 97,108,qe000108,,
@@ -119,7 +119,7 @@ index,quest_item_id,code,name,description
 117,128,qe000128,Foxy's Fur,A Foxy's fur.
 118,129,qe000092,Monera Remains,Monera Remains
 119,130,qe000130,Halloween Candy,Halloween Candy
-120,131,qe000131,Zero Seven Wreckage,Wreckage of a Zero Seven.
+120,131,qe000131,Zero-Seven Wreckage,Wreckage of a Zero-Seven.
 121,132,qe000132,Nine Fox's Fur,Fox fur from a Nine Fox.
 122,133,qe000133,Delivery Receipt,Delivery Receipt
 123,134,qe000134,List of new Students,List of newly enrolled students who have recently started attending the academy.
@@ -128,7 +128,7 @@ index,quest_item_id,code,name,description
 126,137,qe000137,Ancient Text,An ancient text.
 127,138,qe000138,Council Volunteer Certificate,Student Council Volunteer Certificate
 128,139,qe000139,Murder Case Report,A murder case report.
-129,140,qe000140,Sucheong Stamp,A stamp Sucheong hands out to students who help the student council.
+129,140,qe000140,Suchong Stamp,A stamp Suchong hands out to students who help the student council.
 130,141,qe000141,Mocha's Handout,Mocha's Handout
 131,142,qe000142,Earthquake Survey Report,An earthquake survey report.
 132,143,qe000143,Lost Glasses,Lost Glasses
@@ -172,7 +172,7 @@ index,quest_item_id,code,name,description
 170,181,qe000181,Secret Radio,A secret radio set.
 171,182,qe000182,Concert Ticket,A ticket to a live show.
 172,183,qe000183,Band Poster,A poster for a band.
-173,184,qe000184,Arena's Instrument,Arena's instrument.
+173,184,qe000184,Alina's Instrument,Alina's instrument.
 174,185,qe000185,Antique Fragment,A fragment of an antique.
 175,186,qe000186,Chicken Blood,Fresh chicken blood. Superstition says it drives off evil spirits.
 176,187,qe000187,Yonggwang Sword,A sword sharing its name with the legendary blade from Korea's creation myth.
@@ -201,7 +201,7 @@ index,quest_item_id,code,name,description
 199,210,qe000210,Poetry Collection,The collection of poems Meiyen likes to read.
 200,211,qe000211,Meiyen's Love Letter,The love letter Meiyen wrote to Hoyang.
 201,212,qe000212,Secret Letter,A letter sealed tight with wax.
-202,213,qe000213,Ruben Shepard's Note,"Scrawled in wobbly handwriting: ""Ask Shin Sohyun for the details..."""
+202,213,qe000213,Ruben Shephard's Note,"Scrawled in wobbly handwriting: ""Ask Shin Sohyun for the details..."""
 203,214,qe000214,Latest Model Mobile Phone,"The latest model: a small, practical mobile phone."
 204,215,qe000215,Digital Camera,An ordinary digital camera.
 205,216,qe000216,Sowol News Writer List,A printout listing the people writing for the next issue and what their articles are about.
@@ -222,11 +222,11 @@ index,quest_item_id,code,name,description
 220,231,qe000231,Meiyen's Hair,A few strands of Meiyen's hair.
 221,232,qe000232,Paige's Handkerchief,"A pretty handkerchief, 100% cotton, with a ribbon on it."
 222,233,qe000233,Pacifier,The pacifier Donguri always has in his mouth.
-223,234,qe000234,Feather Fan,The feather fan Somunyan-sensei uses.
-224,235,qe000235,Somunyan-sensei's Ribbon,Somunyan-sensei's ribbon.
+223,234,qe000234,Feather Fan,The feather fan Somunyang-sensei uses.
+224,235,qe000235,Somunyang-sensei's Ribbon,Somunyang-sensei's ribbon.
 225,236,qe000236,Johnny's Red Hood,The red hood Johnny wears on his head.
-226,237,qe000237,Sucheong Guard Armband,The legendary(?) armband only the guards in Sucheong's favour may wear.
-227,238,qe000238,Arena's Headphones,The headphones Arena always wears.
+226,237,qe000237,Suchong Guard Armband,The legendary(?) armband only the guards in Suchong's favour may wear.
+227,238,qe000238,Alina's Headphones,The headphones Alina always wears.
 228,239,qe000239,Sheep Doll,The slightly small sheep doll Hyunrang keeps.
 229,240,qe000240,Cat Collar,"A collar for a pet cat's neck, bearing the Estiva crest."
 230,241,qe000241,Cat Bell,"A bell for a pet cat's neck, bearing the Estiva crest."
@@ -240,7 +240,7 @@ index,quest_item_id,code,name,description
 238,249,qe000249,Yitian Sword,"A sword sharing its name with the legendary blade said to have belonged to Cao Cao, the Three Kingdoms warlord."
 239,250,qe000250,Ben-sensei's Briefcase,The briefcase Ben-sensei carries.
 240,251,qe000251,Kim Daegam's Axe,The big axe Kim Daegam carries.
-241,252,qe000252,Denpu's Bow,The bow Denpu carries.
+241,252,qe000252,Demp's Bow,The bow Demp carries.
 242,253,qe000253,Puppet Master's Straw Hat,The straw hat the Puppet Master wears.
 243,254,qe000254,Medicine Bottle,A medicine bottle.
 244,255,qe000255,Ectoplasm,Ectoplasm.
@@ -267,7 +267,7 @@ index,quest_item_id,code,name,description
 265,276,qe000276,Straw Hat,"A tattered straw hat, full of holes."
 266,277,qe000277,Star Shard,A shard of a star.
 267,278,qe000278,Greenhouse Card Key,The card key used to open the greenhouse gate.
-268,279,qe000279,Tableware,The tableware the Superbees treasure.
+268,279,qe000279,Tableware,The tableware the Sparbies treasure.
 269,280,qe000280,Furred Shackles,Shackles lined with fur.
 270,281,qe000281,Frog's Hind Legs,"Frog's hind legs, nice and meaty. Popular among certain gourmets."
 271,282,qe000282,Spider's Leg,A broken-off spider's leg.
@@ -289,19 +289,19 @@ index,quest_item_id,code,name,description
 287,298,qe000298,Bianca-sensei's Cigarette End,A cigarette end Bianca-sensei smoked and threw away. The way it is crushed flat seems to say something about her character.
 288,299,qe000299,Fire Extinguisher,A tool for putting out fires. Not impossible to use as decoration?
 289,300,qe000300,Stalin's Moustache,"Stalin's long moustache, and his pride. Very well groomed."
-290,301,qe000301,Strong Insecticide,"A strong insecticide for Superbees, made from a Superbee's own tail. How well it works is anyone's guess."
+290,301,qe000301,Strong Insecticide,"A strong insecticide for Superbees, made from a Sparbie's own tail. How well it works is anyone's guess."
 291,302,qe000302,Embarrassing Photo of Anda,A photo of Anda in a tight spot. Funny however many times you look at it.
 292,303,qe000303,Photo of Christine,"A photo of Christine taken in secret. The angle is perfect, too."
 293,304,qe000304,Mujina Fur,"A mujina's fur, surprisingly fluffy."
 294,305,qe000305,Hoggy Puppet's Leg,The leg of a vicious-looking Hoggy Puppet. It looks ready to start moving on its own.
 295,306,qe000306,Nina's Claw,"Nina's claw. Sharp and filthy, so a scratch from it looks likely to make you ill."
 296,307,qe000307,Myurobie's Wing,A Myurobie's wing. Prettier than you would expect.
-297,308,qe000308,Superbee's Tail,A rare Superbee tail.
-298,309,qe000309,Francois's Body Fluid,Body fluid taken to check Francois's health. Dangerous to touch directly.
-299,310,qe000310,Sai Croco's Eyeball,The eyeball of the giant beast Sai Croco.
+297,308,qe000308,Sparbie's Tail,A rare Sparbie tail.
+298,309,qe000309,François's Body Fluid,Body fluid taken to check François's health. Dangerous to touch directly.
+299,310,qe000310,Cycloco's Eyeball,The eyeball of the giant beast Cycloco.
 300,311,qe000311,Snail Meat,"Sticky, slimy snail meat. Just looking at it turns your stomach."
 301,312,qe000312,Frog Meat,Slippery frog meat. You would not particularly want to eat it.
-302,313,qe000313,King Superbee's Bag,The bag a King Superbee was carrying. Surprisingly cute.
+302,313,qe000313,King Sparbie's Bag,The bag a King Sparbie was carrying. Surprisingly cute.
 303,314,qe000314,Snail Milk,Milk you would rather not drink; it looks like it would make you sick.
 304,315,qe000315,Meiyen's Love Letter,"A letter with Meiyen's feelings in it. You would like to read it, but that would not be the decent thing to do."
 305,316,qe000316,Paper with Hoyang's Poem,A scrap of paper with one of Hoyang's poems on it. He seems to have gone off it halfway through and thrown it away.
@@ -315,8 +315,8 @@ index,quest_item_id,code,name,description
 313,324,qe000324,Frog Milk,Milk you would rather not even look at; it looks like it would make you sick.
 314,325,qe000325,Fragment of a Strange Object,A fragment of an unidentified object. Apparently some people like collecting these...
 315,326,qe000326,Barrier Blueprint,"The blueprint for the ""Study Today, Study Tomorrow Barrier"". Written in dreadful handwriting and hard to make out."
-316,327,qe000327,Sucheong's Tasting Notes,"Notes on drinking frog milk. They read ""Extremely satisfying."" Seriously!?"
-317,328,qe000328,Shitoumaru's Tasting Notes,"Notes on drinking frog milk. They read ""Truly delicious."" Really!?"
+316,327,qe000327,Suchong's Tasting Notes,"Notes on drinking frog milk. They read ""Extremely satisfying."" Seriously!?"
+317,328,qe000328,Yochimaru's Tasting Notes,"Notes on drinking frog milk. They read ""Truly delicious."" Really!?"
 318,329,qe000329,Johnny's Tasting Notes,"Notes on drinking frog milk. They read ""Incredibly good."" Could it actually be true?"
 319,330,qe000330,Mujina Guard's Whistle,"The whistle a Mujina guard always carries. Guards attack before they blow it, so it does not get much use."
 320,331,qe000024,Mark of Promotion,A certificate of promotion from Bianca-sensei.
@@ -343,7 +343,7 @@ index,quest_item_id,code,name,description
 341,352,qe000347,Werewolf's Fang,"A werewolf's fang: hard, sharp and thoroughly intimidating."
 342,353,qe000334,Nine Fox's Fang,"A Nine Fox's fang, healthy and without a single cavity."
 343,354,qe000358,Photo of a Strange Fish,A photo of a suspicious fish that surely cannot taste good. Taken from every angle.
-344,355,qe000355,Investigation Report,An investigation report on Sucheong's secret base (?).
+344,355,qe000355,Investigation Report,An investigation report on Suchong's secret base (?).
 345,356,qe000342,Man's Handkerchief,A man's handkerchief that goes well with a dark suit. Slightly damp.
 346,357,qe000355,Document Envelope,An envelope of paperwork for applying for a bank loan. Its thickness says a great deal about how hard the world is.
 347,358,qe000349,Receipt,Proof that a delivery was completed. Without it there will be trouble later.
@@ -352,7 +352,7 @@ index,quest_item_id,code,name,description
 350,361,qe000359,Dice,Somewhat suspicious dice. Rumour says certain numbers come up rather often...
 351,362,qe000335,Business Idea Notebook,A notebook crammed with plans for secret ventures. All of it thoroughly disreputable.
 352,363,qe000360,Bomb,"A modern bomb: small, but boasting real destructive power."
-353,364,qe000351,Training Certificate,Proof that you completed Stephano's training. Without it you might be made to take the training again...?
+353,364,qe000351,Training Certificate,Proof that you completed Stefano's training. Without it you might be made to take the training again...?
 354,365,qe000117,Photo of the Old School Building,A photo of the whole old school building. The picture quality is not good.
 355,366,qe000008,Bloody Ducky's Tooth,A Bloody Ducky's tooth. It does not look like it brushes much...
 356,367,qe000258,Landmine Fragment,A fragment of an exploded landmine. It had buried itself in a hard wall and was battered to pieces.
@@ -378,11 +378,11 @@ index,quest_item_id,code,name,description
 376,386,etc_cs030011,Trace of a Legend,A trace said to appear nearby whenever a legend is born. Historians build their research on traces like this.
 377,387,etc_cs030152,Teardrop Shard,"A gem said to form when a fallen tear crystallises. It is teardrop-shaped: round below, conical above."
 378,388,qe000323,Marionette,A mechanical doll made abroad. Not that different from a puppet.
-379,389,etc_cs030171,Sucheong's Diary,"The diary in which Sucheong writes up the day's events. Surprisingly meticulous, though every word has been doctored in his favour."
+379,389,etc_cs030171,Suchong's Diary,"The diary in which Suchong writes up the day's events. Surprisingly meticulous, though every word has been doctored in his favour."
 380,390,etc_cs030005,Page from Torvalds' Diary,"A page from the diary of L. Torvalds, chairman of the shopping-district alliance, recording his daily life. It has come apart, so it cannot be read."
-381,391,etc_cs030082,Lunchbox,A very appetising lunchbox. It is a real shame that it has to be delivered to Shitoumaru.
-382,392,etc_cs030039,Grilled Mutton,"Very appetising grilled mutton. It has to be delivered to Shitoumaru, but surely one bite...?"
-383,393,etc_cs030006,Report Card,Arena's report card. Deliver it without looking inside.
+381,391,etc_cs030082,Lunchbox,A very appetising lunchbox. It is a real shame that it has to be delivered to Yochimaru.
+382,392,etc_cs030039,Grilled Mutton,"Very appetising grilled mutton. It has to be delivered to Yochimaru, but surely one bite...?"
+383,393,etc_cs030006,Report Card,Alina's report card. Deliver it without looking inside.
 384,394,etc_cs030050,Rock CD,"A CD by a minor rock band you have probably never heard of. Calling it a ""disc"" is questionable, and the songs on it are about as individual in style. Deliver it to Arena."
 385,395,etc_cs030045,Mystery Feed,"No telling what is in it, but it smells appalling. What animal is this feed for? Deliver it to Hachi."
 386,396,etc_cs030068,Sparkling Stone,A sparkling stone that looks useful for making accessories. Deliver it to Hachi.
@@ -403,7 +403,7 @@ index,quest_item_id,code,name,description
 401,446,etc_cs030017,Lamb's Wool,"A bundle of soft, fluffy lamb's wool. It looks very warm."
 402,447,etc_cs030018,Barausu Leaf,"A Barausu's leaf. It smells terrible, but apparently it makes medicine."
 403,448,etc_cs030069,Pumpkin,A pumpkin with an odd pattern carved into it. It still looks edible.
-404,449,etc_cs030037,Globee's Insides,Meat taken from inside a Globee's hard shell. It hardly looks edible.
+404,449,etc_cs030037,Globie's Insides,Meat taken from inside a Globie's hard shell. It hardly looks edible.
 405,450,etc_cs030057,Soso Skeleton's Bone,A bone that came out of a Soso Skeleton. Is this really a Soso Skeleton's skeleton?
 406,451,etc_cs030010,Stone Slab Fragment,A fragment of a large stone slab that split apart.
 407,452,etc_cs030086,Kamaitachi's Medicine,The medicine a kamaitachi keeps hidden. It is said to be the specific remedy for a kamaitachi's cuts.
