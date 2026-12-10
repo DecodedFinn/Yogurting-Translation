@@ -2065,6 +2065,7 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 75255,reinforce_5001,Top Stone Y4 T3 C,"A source stone that attaches to a uniform top. For year 4, tier 3, grade C.",Reinforces equipment,10,0,5,0
 75256,reinforce_5001,Top Stone Y4 T3 C+,"A source stone that attaches to a uniform top. For year 4, tier 3, grade C+.",Reinforces equipment,10,0,5,0
 75257,reinforce_5001,Top Stone Y4 T3 B-,"A source stone that attaches to a uniform top. For year 4, tier 3, grade B-.",Reinforces equipment,10,0,5,0
+75258,reinforce_5001,Top Stone Y4 T3 B,"A source stone that attaches to a uniform top. For year 4, tier 3, grade B.",Reinforces equipment,10,0,5,0
 75259,reinforce_5001,Top Stone Y4 T3 B+,"A source stone that attaches to a uniform top. For year 4, tier 3, grade B+.",Reinforces equipment,10,0,5,0
 75260,reinforce_5001,Top Stone Y4 T3 A-,"A source stone that attaches to a uniform top. For year 4, tier 3, grade A-.",Reinforces equipment,10,0,5,0
 75261,reinforce_5001,Top Stone Y4 T3 A,"A source stone that attaches to a uniform top. For year 4, tier 3, grade A.",Reinforces equipment,10,0,5,0
@@ -4071,7 +4072,8 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 173300,reinforce_3001,Mura Stone Y5 T1 +2,"A source stone that attaches to a mura.<br>Made from a year 5, tier 1 weapon (reinforced +2).<br>(Max Power Gauge +1)",Reinforces equipment,11,0,5,0
 173301,reinforce_3001,Mura Stone Y5 T1 +3,"A source stone that attaches to a mura.<br>Made from a year 5, tier 1 weapon (reinforced +3).<br>(Max Power Gauge +1)",Reinforces equipment,11,0,5,0
 173302,reinforce_3001,Mura Stone Y5 T1 +4,"A source stone that attaches to a mura.<br>Made from a year 5, tier 1 weapon (reinforced +4).<br>(Max Power Gauge +1)",Reinforces equipment,11,0,5,0
-173303,reinforce_3001,Mura Stone Y5 T1 +5,"A source stone that attaches to a mura.<br>Made from a year 5, tier 1 weapon (reinforced +5).<br>(Max Power Gauge +1)",Reinforces equipment,11,0,5,-282666836
+173303,reinforce_3001,Mura Stone Y5 T1 +5,"A source stone that attaches to a mura.<br>Made from a year 5, tier 1 weapon (reinforced +5).<br>(Max Power Gauge +1)",Reinforces equipment,11,0,5,0
+173304,reinforce_3001,Mura Stone Y5 T1 +6,"A source stone that attaches to a mura.<br>Made from a year 5, tier 1 weapon (reinforced +6).<br>(Max Power Gauge +1)",Reinforces equipment,11,0,5,0
 173305,reinforce_3001,Mura Stone Y5 T1 +7,"A source stone that attaches to a mura.<br>Made from a year 5, tier 1 weapon (reinforced +7).<br>(Max Power Gauge +1)",Reinforces equipment,11,0,5,0
 173306,reinforce_3001,Mura Stone Y5 T1 +8,"A source stone that attaches to a mura.<br>Made from a year 5, tier 1 weapon (reinforced +8).<br>(Max Power Gauge +1)",Reinforces equipment,11,0,5,0
 173307,reinforce_3001,Mura Stone Y5 T1 +9,"A source stone that attaches to a mura.<br>Made from a year 5, tier 1 weapon (reinforced +9).<br>(Max Power Gauge +1)",Reinforces equipment,11,0,5,0
@@ -4966,6 +4968,7 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 176215,reinforce_6001,Bottom Stone Y4 T2 +5,"A source stone that attaches to uniform bottoms.<br>Made from a year 4, tier 2 uniform (reinforced +5).",Reinforces equipment,9,0,5,0
 176216,reinforce_6001,Bottom Stone Y4 T2 +6,"A source stone that attaches to uniform bottoms.<br>Made from a year 4, tier 2 uniform (reinforced +6).",Reinforces equipment,9,0,5,0
 176217,reinforce_6001,Bottom Stone Y4 T2 +7,"A source stone that attaches to uniform bottoms.<br>Made from a year 4, tier 2 uniform (reinforced +7).",Reinforces equipment,9,0,5,0
+176218,reinforce_6001,Bottom Stone Y4 T2 +8,"A source stone that attaches to uniform bottoms.<br>Made from a year 4, tier 2 uniform (reinforced +8).",Reinforces equipment,9,0,5,0
 176219,reinforce_6001,Bottom Stone Y4 T2 +9,"A source stone that attaches to uniform bottoms.<br>Made from a year 4, tier 2 uniform (reinforced +9).",Reinforces equipment,9,0,5,0
 176220,reinforce_6001,Bottom Stone Y4 T2 +10,"A source stone that attaches to uniform bottoms.<br>Made from a year 4, tier 2 uniform (reinforced +10).",Reinforces equipment,9,0,5,0
 176221,reinforce_6001,Bottom Stone Y4 T3,"A source stone that attaches to uniform bottoms.<br>Made from a year 4, tier 3 uniform (not reinforced).",Reinforces equipment,9,0,5,0
@@ -6768,7 +6771,7 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 273383,reinforce_3001,2nd Term Mura Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to a mura.<br>(Max Power Gauge +1)<br>(Can't be traded),Reinforces equipment,11,1,5,0
 273384,reinforce_3001,2nd Term Mura Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to a mura.<br>(Max Power Gauge +1)<br>(Can't be traded),Reinforces equipment,11,1,5,0
 273385,reinforce_3001,2nd Term Mura Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to a mura.<br>(Max Power Gauge +1)<br>(Can't be traded),Reinforces equipment,11,1,5,0
-273386,reinforce_3001,2nd Term Mura Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to a mura.<br>(Max Power Gauge +1)<br>(Can't be traded),Reinforces equipment,-918187566,424950964,-978974179,-156929314
+273386,reinforce_3001,2nd Term Mura Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to a mura.<br>(Max Power Gauge +1)<br>(Can't be traded),Reinforces equipment,11,1,5,0
 273387,reinforce_3001,2nd Term Mura Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to a mura.<br>(Max Power Gauge +1)<br>(Can't be traded),Reinforces equipment,11,1,5,0
 273388,reinforce_3001,2nd Term Mura Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to a mura.<br>(Max Power Gauge +1)<br>(Can't be traded),Reinforces equipment,11,1,5,0
 273389,reinforce_3001,2nd Term Mura Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to a mura.<br>(Max Power Gauge +1)<br>(Can't be traded),Reinforces equipment,11,1,5,0
@@ -7663,7 +7666,8 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 276297,reinforce_6001,2nd Term Bottom Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to uniform bottoms.<br>(Can't be traded),Reinforces equipment,11,1,5,0
 276298,reinforce_6001,2nd Term Bottom Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to uniform bottoms.<br>(Can't be traded),Reinforces equipment,11,1,5,0
 276299,reinforce_6001,2nd Term Bottom Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to uniform bottoms.<br>(Can't be traded),Reinforces equipment,11,1,5,0
-276300,reinforce_6001,2nd Term Bottom Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to uniform bottoms.<br>(Can't be traded),Reinforces equipment,11,1,399048709,-442526020
+276300,reinforce_6001,2nd Term Bottom Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to uniform bottoms.<br>(Can't be traded),Reinforces equipment,11,1,5,0
+276301,reinforce_6001,2nd Term Bottom Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to uniform bottoms.<br>(Can't be traded),Reinforces equipment,11,1,5,0
 276302,reinforce_6001,2nd Term Bottom Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to uniform bottoms.<br>(Can't be traded),Reinforces equipment,11,1,5,0
 276303,reinforce_6001,2nd Term Bottom Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to uniform bottoms.<br>(Can't be traded),Reinforces equipment,11,1,5,0
 276304,reinforce_6001,2nd Term Bottom Stone,A gift for the start of Yogurting's 2nd term: a source stone that attaches to uniform bottoms.<br>(Can't be traded),Reinforces equipment,11,1,5,0
@@ -8716,7 +8720,8 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 39014,club_0004,EX Friendship Stone (Rename),An item for renaming a club. Rumor has it you're more likely to think of a good name than with the normal one.,Rename club,10,0,0,0
 39015,etc_cs039014,Scissors,Lets you play rock-paper-scissors with Anna and Nana.<br>Word is you get a present whether you win or lose?,Throws scissors,9,0,0,0
 39016,etc_cs039015,Rock,Lets you play rock-paper-scissors with Anna and Nana.<br>Word is you get a present whether you win or lose?,Throws rock,9,0,0,0
-39017,etc_cs039016,Paper,Lets you play rock-paper-scissors with Anna and Nana.<br>Word is you get a present whether you win or lose?,Throws paper,9,0,-2063597568,-1522014006
+39017,etc_cs039016,Paper,Lets you play rock-paper-scissors with Anna and Nana.<br>Word is you get a present whether you win or lose?,Throws paper,9,0,0,0
+39018,etc_cs030096,Proof of Mastery,"Talk to Yochimaru, Hachi, Alina or Father Vermont, who teach skills.<br>They'll raise your weapon proficiency based on your current level.<br>(Can't be traded or sold)",Gain weapon mastery,9,3,0,0
 39019,etc_cs030001,Traditional Hanbok Voucher,"Give it to Anna and Nana to trade it for a traditional hanbok. It stops working once the event is over, so watch out!",Trade for a hanbok,9,0,0,0
 69999,etc_di069999,Secret!!!,???,???,7,4,3,0
 60001,etc_di060001,Stand001,Standing pose 1,Lets you dance,7,4,3,0
