@@ -8464,19 +8464,19 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 10009,potion_0009,Premium Big Bottle Milk,"Drink all you want of this premium regional milk, rich in nutrients!",Restores 1750 HP,8,4,1,0
 10010,potion_0010,PET Bottle Milk,"Special milk in a PET bottle, made for milk fanatics!",Restores 2060 HP,8,4,1,0
 10011,potion_0011,Premium PET Bottle Milk,"Special milk in a PET bottle, made for milk fanatics! And it's a premium regional brand, rich in nutrients!",Restores 2410 HP,8,4,1,0
-20001,potionhigh_0001,ガンバミン 101,瞬間的に栄養補給してくれる神秘のドリンク,瞬間的に HPを 110 回復,8,4,1,1
-20002,potionhigh_0002,ガンバミン 404,瞬間的に栄養補給してくれる神秘のドリンク,瞬間的に HPを 1440 回復,8,4,1,1
-29001,potionhigh_9001,ファンタミニオレンジ,瞬間的に体力を回復してくれるファンタミニボトルオレンジ味,瞬間的に HPを 60 回復,8,4,1,1
-29002,potionhigh_9002,ファンタミニアイスベリー,瞬間的に多くの体力を回復してくれるファンタミニボトルアイスベリー味,瞬間的に HPを 120 回復,8,4,1,1
-29003,potionhigh_9003,BIGフラマンドル,おなかが空いたらおいしいフラマンドルパンを食べよう！,瞬間的に HPを 120 回復,8,4,1,1
-29010,potionhigh_9010,バレンタインチョコ,あの子からもらったバレンタインチョコ。食べると瞬間的に HPが完全回復し、さらにパワーゲージが1回分チャージされる,HP完全回復、パワー +1,8,7,1,1
-29011,potionhigh_9011,ガンバミンV,スポーツマンにオススメの勝利のドリンク。飲むと瞬間的に HPが完全回復し、さらにパワーゲージが1回分チャージされる,HP完全回復、パワー +1,8,7,1,1
-29012,potionhigh_9012,ガンバミンS,スポーツマンにオススメの勝利のドリンク。飲むとパワーゲージが1回分チャージされる,パワー +1,8,7,1,1
-29013,potionhigh_0001,イベントガンバミン 101,瞬間的に栄養補給してくれる神秘のドリンク,瞬間的に HPを 60 回復,8,4,1,1
-29014,potionhigh_0002,イベントガンバミン 404,瞬間的に栄養補給してくれる神秘のドリンク,瞬間的に HPを 120 回復,8,4,1,1
-29015,potionhigh_9011,イベントガンバミンV,スポーツマンにオススメの勝利のドリンク。飲むとパワーゲージが1回分チャージされる,HP完全回復、パワー +1,8,7,1,1
-29016,potionhigh_0001,ガンバミン01,稀少な薬草やスパイスを混ぜて作られたという、超高級な栄養ドリンクの試作品。量産化されたガンバミンはこれの廉価版。これを飲んだ者はいつか人間の限界を越えられるという噂がある,瞬間的に HPを 110 回復,8,6,1,1
-20003,potionhigh_0003,ガンバミン 202,瞬間的に栄養補給してくれる神秘のドリンク,瞬間的に HPを 670 回復,8,4,1,1
+20001,potionhigh_0001,Ganbamin 101,A mysterious drink that gives you an instant energy boost.,Instantly +110 HP,8,4,1,1
+20002,potionhigh_0002,Ganbamin 404,A mysterious drink that gives you an instant energy boost.,Instantly +1440 HP,8,4,1,1
+29001,potionhigh_9001,Fanta Mini Orange,A mini bottle of Orange Fanta that restores HP instantly.,Instantly +60 HP,8,4,1,1
+29002,potionhigh_9002,Fanta Mini Ice Berry,A mini bottle of Ice Berry Fanta that restores lots of HP instantly.,Instantly +120 HP,8,4,1,1
+29003,potionhigh_9003,BIG Flamandre,Hungry? Have some tasty Flamandre bread!,Instantly +120 HP,8,4,1,1
+29010,potionhigh_9010,Valentine's Chocolate,Valentine's chocolate from that special someone. Eat it to fully restore your HP instantly and fill the Power Gauge by one charge.,"Full HP, Power +1",8,7,1,1
+29011,potionhigh_9011,Ganbamin V,"The drink of victory, recommended for athletes. Drink it to fully restore your HP instantly and fill the Power Gauge by one charge.","Full HP, Power +1",8,7,1,1
+29012,potionhigh_9012,Ganbamin S,"The drink of victory, recommended for athletes. Drink it to fill the Power Gauge by one charge.",Power +1,8,7,1,1
+29013,potionhigh_0001,Event Ganbamin 101,A mysterious drink that gives you an instant energy boost.,Instantly +60 HP,8,4,1,1
+29014,potionhigh_0002,Event Ganbamin 404,A mysterious drink that gives you an instant energy boost.,Instantly +120 HP,8,4,1,1
+29015,potionhigh_9011,Event Ganbamin V,"The drink of victory, recommended for athletes. Drink it to fill the Power Gauge by one charge.","Full HP, Power +1",8,7,1,1
+29016,potionhigh_0001,Ganbamin 01,"A prototype of a super-premium energy drink, said to be blended from rare herbs and spices. The mass-produced Ganbamin is a cheaper version of this. Rumor has it whoever drinks it will one day go beyond human limits.",Instantly +110 HP,8,6,1,1
+20003,potionhigh_0003,Ganbamin 202,A mysterious drink that gives you an instant energy boost.,Instantly +670 HP,8,4,1,1
 30001,etc_cs030001,Greenhouse Card Key,A card key for the greenhouse. It opens a gate somewhere inside.,Greenhouse gate key,7,1,0,0
 30002,etc_cs030002,Origami,Brightly colored paper. Fold it into all kinds of shapes.,Sells at the shop,7,0,0,0
 30003,etc_cs030003,Paper Crane,The classic origami craft. People fold a thousand of them as a get-well gift.,Sells at the shop,7,0,0,0
@@ -8719,33 +8719,33 @@ item_id,code,name,desc,extra,i0,i1,i2,i3
 39017,etc_cs039016,Paper,Lets you play rock-paper-scissors with Anna and Nana.<br>Word is you get a present whether you win or lose?,Throws paper,9,0,-2063597568,-1522014006
 39019,etc_cs030001,Traditional Hanbok Voucher,"Give it to Anna and Nana to trade it for a traditional hanbok. It stops working once the event is over, so watch out!",Trade for a hanbok,9,0,0,0
 69999,etc_di069999,Secret!!!,???,???,7,4,3,0
-60001,etc_di060001,Stand001,立ち姿勢1,ダンスができる,7,4,3,0
-60002,etc_di060002,Basic001,落ちている物を拾うポーズ,ダンスができる,8,4,3,0
-60003,etc_di060003,Basic002,左に方向修正,ダンスができる,8,4,3,0
-60004,etc_di060004,Basic003,右に方向修正,ダンスができる,8,4,3,0
-60005,etc_di060005,Basic004,ばったりと倒れる,ダンスができる,8,4,3,0
-60006,etc_di060006,Stand002,立ち姿勢2,ダンスができる,7,4,3,0
-60007,etc_di060007,Stand003,立ち姿勢3,ダンスができる,7,4,3,0
-60008,etc_di060008,Act001,アクションポーズ1,ダンスができる,9,4,3,0
-60009,etc_di060009,Act002,アクションポーズ2,ダンスができる,9,4,3,0
-60010,etc_di060010,Act011,アクションポーズ3,ダンスができる,9,4,3,0
-60011,etc_di060011,Act012,アクションポーズ4,ダンスができる,9,4,3,0
-60012,etc_di060012,Act013,アクションポーズ5,ダンスができる,9,4,3,0
-60013,etc_di060013,Act014,アクションポーズ6,ダンスができる,9,4,3,0
-60014,etc_di060014,Act021,アクションポーズ7,ダンスができる,9,4,3,0
-60015,etc_di060015,Act022,アクションポーズ8,ダンスができる,9,4,3,0
-60016,etc_di060016,Act023,アクションポーズ9,ダンスができる,9,4,3,0
-60017,etc_di060017,Act024,アクションポーズ10,ダンスができる,9,4,3,0
-60018,etc_di060018,Stand004,立ち姿勢4,ダンスができる,7,4,3,0
-60019,etc_di060019,Special001,スペシャルダンス1,ダンスができる,10,4,3,0
-60020,etc_di060020,Special002,スペシャルダンス2,ダンスができる,10,4,3,0
-60021,etc_di060021,Stand005,立ち姿勢5,ダンスができる,7,4,3,0
-60022,etc_di060022,Act003,アクションポーズ11,ダンスができる,9,4,3,0
-60023,etc_di060023,Act004,アクションポーズ12,ダンスができる,9,4,3,0
-60024,etc_di060024,Basic005,左に 90度回る,ダンスができる,8,4,3,0
-60025,etc_di060025,Act005,アクションポーズ13,ダンスができる,9,4,3,0
-60026,etc_di060026,Special003,スペシャルダンス3,ダンスができる,10,4,3,0
-60027,etc_di060027,Special004,スペシャルダンス4,ダンスができる,10,4,3,0
+60001,etc_di060001,Stand001,Standing pose 1,Lets you dance,7,4,3,0
+60002,etc_di060002,Basic001,Pose for picking something up off the ground,Lets you dance,8,4,3,0
+60003,etc_di060003,Basic002,Turn to the left,Lets you dance,8,4,3,0
+60004,etc_di060004,Basic003,Turn to the right,Lets you dance,8,4,3,0
+60005,etc_di060005,Basic004,Fall flat on the ground,Lets you dance,8,4,3,0
+60006,etc_di060006,Stand002,Standing pose 2,Lets you dance,7,4,3,0
+60007,etc_di060007,Stand003,Standing pose 3,Lets you dance,7,4,3,0
+60008,etc_di060008,Act001,Action pose 1,Lets you dance,9,4,3,0
+60009,etc_di060009,Act002,Action pose 2,Lets you dance,9,4,3,0
+60010,etc_di060010,Act011,Action pose 3,Lets you dance,9,4,3,0
+60011,etc_di060011,Act012,Action pose 4,Lets you dance,9,4,3,0
+60012,etc_di060012,Act013,Action pose 5,Lets you dance,9,4,3,0
+60013,etc_di060013,Act014,Action pose 6,Lets you dance,9,4,3,0
+60014,etc_di060014,Act021,Action pose 7,Lets you dance,9,4,3,0
+60015,etc_di060015,Act022,Action pose 8,Lets you dance,9,4,3,0
+60016,etc_di060016,Act023,Action pose 9,Lets you dance,9,4,3,0
+60017,etc_di060017,Act024,Action pose 10,Lets you dance,9,4,3,0
+60018,etc_di060018,Stand004,Standing pose 4,Lets you dance,7,4,3,0
+60019,etc_di060019,Special001,Special dance 1,Lets you dance,10,4,3,0
+60020,etc_di060020,Special002,Special dance 2,Lets you dance,10,4,3,0
+60021,etc_di060021,Stand005,Standing pose 5,Lets you dance,7,4,3,0
+60022,etc_di060022,Act003,Action pose 11,Lets you dance,9,4,3,0
+60023,etc_di060023,Act004,Action pose 12,Lets you dance,9,4,3,0
+60024,etc_di060024,Basic005,Turn 90 degrees to the left,Lets you dance,8,4,3,0
+60025,etc_di060025,Act005,Action pose 13,Lets you dance,9,4,3,0
+60026,etc_di060026,Special003,Special dance 3,Lets you dance,10,4,3,0
+60027,etc_di060027,Special004,Special dance 4,Lets you dance,10,4,3,0
 40001,etc_rb040001,バトルボックス[エスティバー1年],エスティバー学園 1年生用の競争エピソードで手に入るボックス。<br>中身は開けてみてのお楽しみ！,ダブルクリックで開けられる,7,0,2,0
 40002,etc_rb040002,バトルボックス[エスティバー2年],エスティバー学園 2年生用の競争エピソードで手に入るボックス。<br>中身は開けてみてのお楽しみ！,ダブルクリックで開けられる,7,0,2,0
 40003,etc_rb040001,武器源石ボックス[1年生用],刀源石 1年 2次 C<br>拳源石 1年 2次 C<br>音源石 1年 2次 C<br>精源石 1年 2次 C<br>の4つが入ったセット,ダブルクリックで開けられる,7,0,4,0
