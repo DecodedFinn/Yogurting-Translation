@@ -76,7 +76,7 @@ with no Japanese text in `clt_csv_source` today has nothing worth doing.
 | MATCHING_RS_EFFECT | 5 | 12 | (none -- numeric/config only) |
 | MATCHING_SKIN_COLOR | 3 | 6 | (none -- numeric/config only) |
 | MATCHING_SOUND | 2 | 309 | (none -- numeric/config only) |
-| MATCHING_SYS_MSG | 7 | 104 | s2 |
+| MATCHING_SYS_MSG | 5 | 1075 | s1,s2 |
 | MATCHING_UNIQUEMON_SPECIAL_EFFECT | 6 | 8 | name |
 | MATCHING_WEAPON_EFFECT | 3 | 193 | (none -- numeric/config only) |
 | MON | 6 | 238 | name |
